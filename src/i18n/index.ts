@@ -30,4 +30,14 @@ i18n.use(initReactI18next).init({
   interpolation: { escapeValue: false },
 });
 
+// In the browser: keep <html lang> in step with in-place switches, and follow back/forward.
+if (typeof window !== "undefined") {
+  i18n.on("languageChanged", (lng) => {
+    document.documentElement.lang = LANGUAGE_META[lng as Language]?.htmlLang ?? lng;
+  });
+  window.addEventListener("popstate", () => {
+    i18n.changeLanguage(languageFromPath(window.location.pathname));
+  });
+}
+
 export default i18n;
