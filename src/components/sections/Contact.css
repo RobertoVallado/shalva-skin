@@ -1,0 +1,4 @@
+.contact { background: var(--cream); }
+.contact-details { margin: 2.5rem 0 0; display: grid; gap: 1.2rem; }
+.contact-details dt { font-size: 0.75rem; color: var(--sage-deep); margin-bottom: 0.2rem; }
+.contact-details dd { margin: 0; color: var(--text-muted); }

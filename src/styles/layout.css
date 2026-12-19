@@ -8,11 +8,10 @@
 /* Responsive card grids */
 .card-grid { display: grid; gap: 1.6rem; }
 .card-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
-.card-grid.cols-4 { grid-template-columns: repeat(4, 1fr); }
 
 @media (max-width: 980px) {
-  .card-grid.cols-3, .card-grid.cols-4 { grid-template-columns: repeat(2, 1fr); }
+  .card-grid.cols-3 { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 760px) {
-  .split, .card-grid.cols-3, .card-grid.cols-4 { grid-template-columns: 1fr; }
+  .split, .card-grid.cols-3 { grid-template-columns: 1fr; }
 }

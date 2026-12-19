@@ -1,13 +1,12 @@
 import type { AnchorHTMLAttributes } from "react";
+import { useTranslation } from "react-i18next";
+import { SITE } from "../../config/site";
 import Anchor from "./Anchor";
-import { useWhatsAppHref, type WhatsAppIntent } from "../../hooks/useWhatsAppHref";
 
-type Props = Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "href"> & {
-  intent?: WhatsAppIntent;
-  service?: string;
-};
+type Props = Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "href">;
 
-export default function WhatsAppLink({ intent = "booking", service, ...rest }: Props) {
-  const href = useWhatsAppHref()(intent, service);
-  return <Anchor href={href} {...rest} />;
+/** Opens WhatsApp with a localized, pre-filled message. */
+export default function WhatsAppLink(props: Props) {
+  const { t } = useTranslation();
+  return <Anchor href={SITE.links.whatsapp(t("whatsapp.message"))} {...props} />;
 }

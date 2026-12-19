@@ -1,10 +1,9 @@
-import type { InputHTMLAttributes, ReactNode, SelectHTMLAttributes, TextareaHTMLAttributes } from "react";
+import type { InputHTMLAttributes, TextareaHTMLAttributes } from "react";
 
 type Common = { name: string; label: string; error?: string };
 type Props =
   | (Common & { as?: "input" } & InputHTMLAttributes<HTMLInputElement>)
-  | (Common & { as: "textarea" } & TextareaHTMLAttributes<HTMLTextAreaElement>)
-  | (Common & { as: "select"; children: ReactNode } & SelectHTMLAttributes<HTMLSelectElement>);
+  | (Common & { as: "textarea" } & TextareaHTMLAttributes<HTMLTextAreaElement>);
 
 /** Labelled form control with an accessible, linked error message. */
 export default function Field({ name, label, error, as = "input", ...rest }: Props) {
@@ -22,8 +21,6 @@ export default function Field({ name, label, error, as = "input", ...rest }: Pro
       <label htmlFor={id}>{label}</label>
       {as === "textarea" ? (
         <textarea {...(rest as TextareaHTMLAttributes<HTMLTextAreaElement>)} {...a11y} />
-      ) : as === "select" ? (
-        <select {...(rest as SelectHTMLAttributes<HTMLSelectElement>)} {...a11y} />
       ) : (
         <input {...(rest as InputHTMLAttributes<HTMLInputElement>)} {...a11y} />
       )}

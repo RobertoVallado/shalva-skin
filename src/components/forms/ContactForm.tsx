@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from "react";
 import { useForm } from "@formspree/react";
 import { useTranslation } from "react-i18next";
 import { SITE } from "../../config/site";
-import { SERVICES } from "../../data/services";
 import Field from "./Field";
 import "./ContactForm.css";
 
@@ -57,14 +56,6 @@ export default function ContactForm() {
 
       <Field name="name" label={t("form.name")} autoComplete="name" error={errors.name} />
       <Field name="email" label={t("form.email")} type="email" autoComplete="email" error={errors.email} />
-      <Field as="select" name="interest" label={t("form.interest")} defaultValue="">
-        <option value="">{t("form.interestDefault")}</option>
-        {SERVICES.map(({ id }) => (
-          <option key={id} value={id}>
-            {t(`services.items.${id}.name`)}
-          </option>
-        ))}
-      </Field>
       <Field as="textarea" name="message" label={t("form.message")} rows={4} error={errors.message} />
 
       <input type="text" name="_gotcha" className="honeypot" tabIndex={-1} autoComplete="off" aria-hidden="true" />

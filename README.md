@@ -26,14 +26,14 @@ npm run deploy   # builds, then publishes dist/ to the gh-pages branch
 ```
 src/
   config/      site.ts (business details, links), sections.ts (anchors + nav order)
-  data/        language-neutral content: services, intents, hours
+  data/        language-neutral content: treatment ids, opening hours
   i18n/        i18next setup, language URLs, typed keys, locales/{es,en}.json
   seo/         head.ts: per-language meta, hreflang, Open Graph, geo tags, schema.org BeautySalon
   entry-server.tsx  render used by scripts/prerender.mjs
-  hooks/       useScrolled, useWhatsAppHref
+  hooks/       useScrolled
   components/
-    layout/    Header, Footer, NavLinks, PromoStrip, LanguageSwitcher
-    sections/  Hero, Intent, Services, Process, About, GiftCard, Visit
+    layout/    Header, Footer, NavLinks, LanguageSwitcher
+    sections/  Hero, Services, About, Contact
     ui/        Section, SectionHeading, Logo, Anchor, WhatsAppLink, Leaf
     forms/     ContactForm, Field
   styles/      tokens, base, layout, shared ui classes (component CSS is colocated)
@@ -48,7 +48,8 @@ Before launch, fill in the street address, postal code, exact coordinates and ph
 ## Editing content
 
 - Copy for both languages: `src/i18n/locales/{es,en}.json`. Keys are type-checked, and both files must have the same keys.
-- Add or reorder a treatment: add an entry to `src/data/services.ts` and add `services.items.<id>` to both locales.
+- Add or reorder a treatment: edit the id list in `src/data/services.ts` and add `services.items.<id>` (name, text) to both locales.
+- The site's goal is contact, not sales: no prices are listed, and every call to action opens WhatsApp or goes to the contact form.
 - Business details (WhatsApp, email, Instagram, Formspree id): `src/config/site.ts`
 
 ## Deploy

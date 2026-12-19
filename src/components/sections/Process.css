@@ -1,3 +1,0 @@
-.process-list { list-style: none; padding: 0; margin: 0; gap: 2rem; }
-.process-step { padding-top: 1.4rem; border-top: 1px solid var(--line); }
-.step-num { display: block; font-size: 3rem; color: var(--clay); line-height: 1; margin-bottom: 0.8rem; }

@@ -18,13 +18,11 @@ export default function Footer() {
           <p>{t("footer.location")}</p>
         </div>
         <nav>
-          <h4 className="label">{t("footer.explore")}</h4>
           <NavLinks />
         </nav>
         <div>
-          <h4 className="label">{t("footer.follow")}</h4>
-          <Anchor href={SITE.links.instagram}>Instagram</Anchor>
           <WhatsAppLink>WhatsApp</WhatsAppLink>
+          <Anchor href={SITE.links.instagram}>Instagram</Anchor>
           <Anchor href={SITE.links.email}>{SITE.email}</Anchor>
         </div>
       </div>

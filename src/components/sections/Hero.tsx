@@ -18,9 +18,9 @@ export default function Hero() {
           </h1>
           <p className="lead">{t("hero.subtitle")}</p>
           <div className="btn-row">
-            <WhatsAppLink className="btn btn-primary">{t("common.bookConsultation")}</WhatsAppLink>
-            <a className="btn btn-ghost" href={sectionHref("services")}>
-              {t("common.seeTreatments")}
+            <WhatsAppLink className="btn btn-primary">{t("common.whatsapp")}</WhatsAppLink>
+            <a className="btn btn-ghost" href={sectionHref("contact")}>
+              {t("form.title")}
             </a>
           </div>
         </div>
@@ -29,7 +29,6 @@ export default function Hero() {
             <div className="arch-glow" />
             <Leaf className="arch-leaf" />
           </div>
-          <div className="hero-badge">{t("hero.badge")}</div>
         </div>
       </div>
     </section>

@@ -28,18 +28,6 @@
   animation: breathe 7s ease-in-out infinite;
 }
 .arch-leaf { position: absolute; bottom: -4%; left: 50%; width: 62%; transform: translateX(-50%); color: var(--sage-deep); opacity: 0.75; }
-.hero-badge {
-  position: absolute;
-  bottom: 8%;
-  left: -2%;
-  background: var(--ivory);
-  padding: 0.8rem 1.2rem;
-  border-radius: var(--radius-pill);
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 1.05rem;
-  box-shadow: var(--shadow);
-}
 
 @keyframes breathe {
   0%, 100% { transform: scale(0.92); opacity: 0.75; }

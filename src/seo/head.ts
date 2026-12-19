@@ -45,7 +45,7 @@ export function structuredData(lng: Language) {
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: t("sections.services"),
-      itemListElement: SERVICES.map(({ id }) => ({
+      itemListElement: SERVICES.map((id) => ({
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",

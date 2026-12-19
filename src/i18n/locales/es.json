@@ -1,162 +1,84 @@
 {
   "meta": {
     "title": "Shalva Skin Studio",
-    "description": "Estudio de cuidado facial en Mérida, Yucatán. Faciales personalizados, peelings, tratamiento para acné, cejas y pestañas. Agenda tu diagnóstico de piel.",
-    "ogDescription": "Faciales personalizados y rituales de cuidado de la piel en Mérida, Yucatán."
+    "description": "Estudio de cuidado facial en Mérida, Yucatán. Faciales personalizados, peelings, tratamiento para acné, cejas y pestañas. Escríbenos y agenda tu cita.",
+    "ogDescription": "Faciales personalizados y cuidado de la piel en Mérida, Yucatán."
   },
   "common": {
     "book": "Agendar cita",
-    "bookConsultation": "Agendar diagnóstico",
-    "seeTreatments": "Ver tratamientos"
+    "whatsapp": "Escríbenos por WhatsApp"
   },
   "sections": {
     "services": "Tratamientos",
-    "process": "Cómo trabajamos",
     "about": "Nosotros",
-    "visit": "Visítanos"
+    "contact": "Contacto"
   },
   "whatsapp": {
-    "booking": "Hola Shalva, me gustaría agendar una cita.",
-    "service": "Hola Shalva, me gustaría agendar: {{service}}.",
-    "gift": "Hola Shalva, me gustaría una tarjeta de regalo."
+    "message": "Hola Shalva, me gustaría más información para agendar una cita."
   },
   "header": {
     "openMenu": "Abrir menú",
     "closeMenu": "Cerrar menú",
     "language": "Idioma"
   },
-  "promo": {
-    "text": "Regala serenidad: tarjetas de regalo disponibles en el estudio.",
-    "cta": "Pedir una tarjeta"
-  },
   "hero": {
     "eyebrow": "Cuidado facial en Mérida, Yucatán",
     "titleA": "Tu piel cambia.",
     "titleB": "Tu cuidado",
     "titleAccent": "también.",
-    "subtitle": "En Shalva escuchamos primero a tu piel y después diseñamos un ritual a su medida. Tratamientos faciales conscientes en Mérida, en un espacio pensado para que bajes el ritmo.",
-    "badge": "Shalva · שלווה · serenidad"
-  },
-  "intent": {
-    "title": "¿Qué buscas hoy?",
-    "subtitle": "Elige por cómo quieres sentirte, no por el nombre del tratamiento.",
-    "items": {
-      "relax": {
-        "title": "Quiero relajarme",
-        "text": "Rituales lentos, aromas suaves y manos que sueltan la tensión.",
-        "link": "Ver rituales"
-      },
-      "skin": {
-        "title": "Quiero mejorar mi piel",
-        "text": "Manchas, textura, acné o sensibilidad: tratamientos con objetivo claro."
-      },
-      "first": {
-        "title": "Es mi primera visita",
-        "text": "Empieza con un diagnóstico y descubre lo que tu piel realmente necesita."
-      }
-    }
+    "subtitle": "Faciales personalizados en un espacio pensado para que bajes el ritmo."
   },
   "services": {
-    "eyebrow": "El menú",
-    "subtitle": "Faciales y tratamientos de piel en nuestro estudio de Mérida. Cada sesión se ajusta al estado de tu piel ese día, sin paquetes complicados.",
-    "book": "Reservar",
-    "duration": "Duración",
-    "note": "La recomendación final siempre se confirma con la valoración profesional en cabina.",
+    "subtitle": "Cada tratamiento se adapta a tu piel. Pregúntanos cuál es el ideal para ti.",
     "items": {
       "consultation": {
         "name": "Cita de diagnóstico",
-        "tag": "Primera visita",
-        "text": "Análisis profesional de tu piel, conversación sobre tus hábitos y un plan de cuidado claro para casa y cabina."
+        "text": "Analizamos tu piel y creamos un plan a tu medida."
       },
       "signature": {
         "name": "Facial Shalva",
-        "tag": "Firma",
-        "text": "Nuestro ritual insignia: limpieza profunda, exfoliación suave, extracción, masaje facial y mascarilla según tu piel."
+        "text": "Nuestro ritual completo: limpieza, extracción, masaje y mascarilla."
       },
       "glow": {
         "name": "Facial express glow",
-        "tag": "Luminosidad",
-        "text": "Una pausa breve que devuelve hidratación y luz. Ideal antes de un evento o entre tratamientos."
+        "text": "Hidratación y luminosidad en poco tiempo."
       },
       "peel": {
         "name": "Peeling y renovación",
-        "tag": "Manchas y textura",
-        "text": "Exfoliación química controlada para unificar el tono, afinar poros y mejorar la textura."
+        "text": "Unifica el tono y mejora la textura de tu piel."
       },
       "acne": {
         "name": "Tratamiento para acné",
-        "tag": "Piel equilibrada",
-        "text": "Limpieza, extracción cuidadosa y activos calmantes para reducir brotes sin agredir la piel."
+        "text": "Reduce brotes y calma la piel sin agredirla."
       },
       "addons": {
         "name": "Cejas, pestañas y dermaplaning",
-        "tag": "Complementos",
-        "text": "Lifting de pestañas, tinte y diseño de cejas o dermaplaning. Solos o como complemento de tu facial."
+        "text": "Lifting, tinte y diseño, solos o con tu facial."
       }
     }
   },
-  "process": {
-    "title": "Un cuidado que te acompaña",
-    "steps": [
-      {
-        "title": "Escuchamos",
-        "text": "Conversamos sobre tu piel, tu rutina y lo que quieres sentir."
-      },
-      {
-        "title": "Personalizamos",
-        "text": "Elegimos técnicas y productos según lo que tu piel necesita hoy."
-      },
-      {
-        "title": "Tratamos",
-        "text": "Un ritual consciente, sin prisas, en un espacio tranquilo."
-      },
-      {
-        "title": "Acompañamos",
-        "text": "Seguimiento y recomendaciones para casa entre cada visita."
-      }
-    ]
-  },
   "about": {
-    "eyebrow": "Nuestra filosofía",
     "title": "Shalva significa serenidad",
-    "paragraphs": [
-      "Creemos que una piel sana empieza con calma. Por eso cada cita en Shalva es tanto un tratamiento como una pausa: un momento para respirar, desconectar y reconectar contigo, lejos del calor y el ritmo de la ciudad.",
-      "Trabajamos con técnicas respetuosas y productos seleccionados para el clima de Yucatán, sin promesas exageradas. Queremos que salgas con la piel luminosa y con la certeza de saber cómo cuidarla."
-    ],
-    "signature": "El equipo de Shalva",
-    "values": [
-      "Escuchar antes de recomendar",
-      "Productos y técnicas adaptados a ti",
-      "Resultados reales, sin presión"
-    ]
+    "text": "Creemos que una piel sana empieza con calma. En nuestro estudio en Mérida primero te escuchamos, elegimos técnicas y productos para tu piel y te acompañamos entre cada visita, sin prisas y sin promesas exageradas.",
+    "signature": "El equipo de Shalva"
   },
-  "gift": {
-    "title": "Regala un momento de calma",
-    "text": "Las tarjetas de regalo de Shalva son el detalle perfecto en Mérida para alguien que merece una pausa.",
-    "cta": "Pedir por WhatsApp"
-  },
-  "visit": {
-    "title": "Tu primera conversación",
-    "subtitle": "Escríbenos con tus dudas o agenda directamente. Te respondemos con gusto.",
-    "addressLabel": "Estudio",
-    "address": "Mérida, Yucatán, México. Dirección exacta por confirmar.",
+  "contact": {
+    "title": "Hablemos",
+    "subtitle": "Escríbenos por WhatsApp o déjanos un mensaje y te respondemos pronto.",
+    "locationLabel": "Ubicación",
+    "location": "Mérida, Yucatán. Atención únicamente con cita.",
     "hoursLabel": "Horario",
     "days": {
       "tueFri": "Martes a viernes",
       "sat": "Sábado",
       "sunMon": "Domingo y lunes"
     },
-    "closed": "cerrado",
-    "byAppointment": "Atención únicamente con cita.",
-    "contactLabel": "Contacto",
-    "whatsapp": "Hablar por WhatsApp"
+    "closed": "cerrado"
   },
   "form": {
     "title": "Envíanos un mensaje",
     "name": "Nombre",
     "email": "Correo electrónico",
-    "interest": "Me interesa",
-    "interestDefault": "Selecciona una opción",
     "message": "Mensaje",
     "submit": "Enviar",
     "sending": "Enviando…",
@@ -169,9 +91,7 @@
   },
   "footer": {
     "tagline": "Piel serena, tú en calma.",
-    "explore": "Explorar",
-    "follow": "Síguenos",
-    "rights": "Todos los derechos reservados.",
-    "location": "Mérida, Yucatán, México"
+    "location": "Mérida, Yucatán, México",
+    "rights": "Todos los derechos reservados."
   }
 }
