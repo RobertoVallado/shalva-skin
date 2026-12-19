@@ -8,7 +8,7 @@
   font-weight: 500;
 }
 
-.eyebrow { font-size: 0.78rem; letter-spacing: 0.22em; color: var(--olive); margin-bottom: 1.1rem; }
+.eyebrow { font-size: 0.78rem; letter-spacing: 0.22em; color: var(--olive-strong); margin-bottom: 1.1rem; }
 
 /* Section heading */
 .section-head { max-width: 40rem; margin-bottom: 3rem; }

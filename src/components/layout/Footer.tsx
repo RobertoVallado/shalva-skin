@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { SITE } from "../../config/site";
+import { FOOTER_ID } from "../../config/sections";
 import Anchor from "../ui/Anchor";
 import Logo from "../ui/Logo";
 import WhatsAppLink from "../ui/WhatsAppLink";
@@ -10,7 +11,7 @@ export default function Footer() {
   const { t } = useTranslation();
 
   return (
-    <footer className="site-footer">
+    <footer id={FOOTER_ID} className="site-footer">
       <div className="container footer-grid">
         <div>
           <Logo variant="light" />

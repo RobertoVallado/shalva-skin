@@ -16,9 +16,12 @@
   place-items: center;
   cursor: pointer;
   box-shadow: 0 12px 28px -10px rgb(var(--olive-strong-rgb) / 0.55);
-  transition: background 0.25s, transform 0.25s;
+  transition: background 0.25s, color 0.25s, transform 0.25s;
 }
 .bubble-toggle:hover { background: var(--olive-deep); transform: translateY(-2px); }
+.contact-bubble[data-over-footer="true"] .bubble-toggle { background: var(--cream); color: var(--olive-strong); }
+.contact-bubble[data-over-footer="true"] .bubble-toggle:hover { background: var(--tint); }
+.contact-bubble[data-over-footer="true"] .bubble-toggle:focus-visible { outline-color: var(--cream); }
 .bubble-toggle:focus-visible { outline: 2px solid var(--olive); outline-offset: 3px; }
 
 .bubble-panel {

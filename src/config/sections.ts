@@ -19,4 +19,7 @@ export const NAV_SECTIONS: Record<Variant, readonly NavSection[]> = {
   full: ["services", "process", "about", "contact"],
 };
 
+/** Footer element id (the floating contact button watches it to stay visible). */
+export const FOOTER_ID = "pie";
+
 export const sectionHref = (key: SectionKey) => `#${SECTION_IDS[key]}`;

@@ -38,7 +38,7 @@
 .text-link { align-self: flex-start; font-size: 0.82rem; border-bottom: 1px solid var(--copper); padding-bottom: 2px; }
 
 .service-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.9rem; }
-.service-tag { font-size: 0.7rem; color: var(--olive); }
+.service-tag { font-size: 0.7rem; color: var(--olive-strong); }
 .service-price { font-family: var(--serif); font-size: 1.15rem; color: var(--olive-strong); }
 
 .process-list {

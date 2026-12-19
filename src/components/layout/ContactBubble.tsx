@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { SITE } from "../../config/site";
-import { sectionHref } from "../../config/sections";
+import { FOOTER_ID, sectionHref } from "../../config/sections";
 import Anchor from "../ui/Anchor";
 import Icon, { type IconName } from "../ui/Icon";
 import WhatsAppLink from "../ui/WhatsAppLink";
@@ -13,9 +13,21 @@ const PANEL_ID = "contact-bubble-panel";
 export default function ContactBubble() {
   const { t } = useTranslation();
   const [open, setOpen] = useState(false);
+  const [overFooter, setOverFooter] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
   const toggleRef = useRef<HTMLButtonElement>(null);
   const close = () => setOpen(false);
+
+  // Invert colors while the (same-toned) footer sits behind the button.
+  useEffect(() => {
+    const footer = document.getElementById(FOOTER_ID);
+    if (!footer) return;
+    const observer = new IntersectionObserver(([entry]) => setOverFooter(entry.isIntersecting), {
+      rootMargin: "0px 0px -50px 0px",
+    });
+    observer.observe(footer);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     if (!open) return;
@@ -49,7 +61,7 @@ export default function ContactBubble() {
   );
 
   return (
-    <div ref={rootRef} className="contact-bubble">
+    <div ref={rootRef} className="contact-bubble" data-over-footer={overFooter}>
       <div id={PANEL_ID} className="bubble-panel" data-open={open} role="dialog" aria-label={t("bubble.title")}>
         <div className="bubble-head">
           <p className="bubble-heading">{t("bubble.title")}</p>
