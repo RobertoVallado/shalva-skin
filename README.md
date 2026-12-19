@@ -70,7 +70,19 @@ Shalva is a home-service (service-area) business, so the structured data lists t
 
 ## Brand assets
 
-`src/assets/brand/` holds the logo as vector SVG, traced from the official 1080px logo artwork: `emblem.svg` and `wordmark.svg` (sage `#8f9785`, gold `#b8a06e`, copper `#c19972`), plus `-light` versions for dark backgrounds. The favicon and touch icon in `public/` are rendered from the emblem. If the designer can supply the original vector files, drop them in with the same names.
+`src/assets/brand/` holds the logo as vector SVG, traced from the official 1080px logo artwork: `emblem.svg` and `wordmark.svg` (sage `#929E86`, gold `#b8a06e`, copper `#C19978`), plus `-light` versions for dark backgrounds. The favicon and touch icon in `public/` are rendered from the emblem. If the designer can supply the original vector files, drop them in with the same names.
+
+## Brand palette
+
+Defined in `src/styles/tokens.css`:
+
+| Token | Color | Use |
+|---|---|---|
+| `--olive-strong` | `#55644F` | Buttons, headings, dark bands (footer, gift band) |
+| `--olive` | `#7C8B6F` | Subtitles, labels, icons |
+| `--sage` | `#929E86` | Logo green; soft backgrounds and details |
+| `--cream` | `#FCF9F2` | Page background (the logo's background) |
+| `--copper` | `#C19978` | Minimal accent: thin lines and dots only |
 
 ## Photo credits
 

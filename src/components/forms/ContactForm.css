@@ -1,8 +1,8 @@
-.contact-card { background: var(--ivory); padding: clamp(1.8rem, 4vw, 2.6rem); display: grid; gap: 1.1rem; }
+.contact-card { background: var(--cream); padding: clamp(1.8rem, 4vw, 2.6rem); display: grid; gap: 1.1rem; }
 .contact-card h3 { margin-bottom: 0.2rem; }
 .contact-card .error:empty { display: none; }
 .contact-card.success { text-align: center; place-items: center; align-content: center; min-height: 280px; }
-.success-mark { font-size: 2rem; color: var(--clay); margin: 0; }
+.success-mark { font-size: 2rem; color: var(--olive); margin: 0; }
 .honeypot { display: none; }
 
 .field { display: grid; gap: 0.35rem; font-size: 0.85rem; letter-spacing: 0.04em; }
@@ -14,14 +14,14 @@
   padding: 0.8rem 1rem;
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
-  background: var(--ivory);
-  color: var(--cocoa);
+  background: var(--cream);
+  color: var(--olive-strong);
   transition: border-color 0.2s, box-shadow 0.2s;
 }
 .field :is(input, textarea):focus {
   outline: none;
-  border-color: var(--clay);
-  box-shadow: 0 0 0 3px rgb(var(--clay-rgb) / 0.2);
+  border-color: var(--olive);
+  box-shadow: 0 0 0 3px rgb(var(--sage-rgb) / 0.2);
 }
 .field [aria-invalid="true"] { border-color: var(--error); }
 .field textarea { resize: vertical; }

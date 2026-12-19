@@ -1,10 +1,10 @@
-.site-footer { background: var(--cocoa-deep); color: var(--sand); padding: 4rem 0 2rem; }
+.site-footer { background: var(--olive-strong); color: rgb(var(--cream-rgb) / 0.85); padding: 4rem 0 2rem; }
 .site-footer p { color: inherit; }
 .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2rem; }
 .footer-grid a:not(.logo) { display: block; margin-bottom: 0.5rem; }
-.footer-grid a:not(.logo):hover { color: var(--ivory); }
+.footer-grid a:not(.logo):hover { color: var(--cream); }
 .footer-tagline { font-family: var(--serif); font-style: italic; font-size: 1.2rem; margin-top: 1rem; }
-.footer-bottom { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid rgb(var(--sand-rgb) / 0.15); font-size: 0.82rem; opacity: 0.7; }
+.footer-bottom { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid rgb(var(--cream-rgb) / 0.15); font-size: 0.82rem; opacity: 0.7; }
 
 @media (max-width: 760px) {
   .footer-grid { grid-template-columns: 1fr; }

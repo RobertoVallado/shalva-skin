@@ -2,12 +2,12 @@
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgb(var(--ivory-rgb) / 0.85);
+  background: rgb(var(--cream-rgb) / 0.85);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid transparent;
   transition: border-color 0.3s, box-shadow 0.3s;
 }
-.site-header.scrolled { border-color: var(--line); box-shadow: 0 6px 24px -18px rgb(var(--cocoa-rgb) / 0.4); }
+.site-header.scrolled { border-color: var(--line); box-shadow: 0 6px 24px -18px rgb(var(--olive-strong-rgb) / 0.4); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); }
 
 .main-nav { display: flex; align-items: center; gap: 1.8rem; font-size: 0.95rem; }
@@ -19,7 +19,7 @@
   bottom: -4px;
   height: 1px;
   width: 0;
-  background: var(--clay);
+  background: var(--copper);
   transition: width 0.25s;
 }
 .main-nav > a:not(.btn):hover::after { width: 100%; }
@@ -36,10 +36,10 @@
   cursor: pointer;
   color: var(--text-muted);
 }
-.lang-switch a[aria-current="page"] { background: var(--sand); color: var(--cocoa); font-weight: 600; }
+.lang-switch a[aria-current="page"] { background: var(--tint); color: var(--olive-strong); font-weight: 600; }
 
 .hamburger { display: none; background: none; border: 0; padding: 8px; cursor: pointer; }
-.hamburger span { display: block; width: 24px; height: 1.5px; background: var(--cocoa); margin: 5px 0; transition: transform 0.3s, opacity 0.3s; }
+.hamburger span { display: block; width: 24px; height: 1.5px; background: var(--olive-strong); margin: 5px 0; transition: transform 0.3s, opacity 0.3s; }
 .hamburger[aria-expanded="true"] span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
 .hamburger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
 .hamburger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
@@ -54,7 +54,7 @@
     align-items: flex-start;
     gap: 1.2rem;
     padding: 1.5rem 1.5rem 2rem;
-    background: var(--ivory);
+    background: var(--cream);
     border-bottom: 1px solid var(--line);
     transform: translateY(-8px);
     opacity: 0;

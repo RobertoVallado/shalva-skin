@@ -8,7 +8,7 @@
   font-weight: 500;
 }
 
-.eyebrow { font-size: 0.78rem; letter-spacing: 0.22em; color: var(--sage-deep); margin-bottom: 1.1rem; }
+.eyebrow { font-size: 0.78rem; letter-spacing: 0.22em; color: var(--olive); margin-bottom: 1.1rem; }
 
 /* Section heading */
 .section-head { max-width: 40rem; margin-bottom: 3rem; }
@@ -37,14 +37,14 @@
 }
 .btn:hover { transform: translateY(-1px); }
 .btn:disabled { opacity: 0.6; cursor: wait; }
-.btn-primary { background: var(--cocoa); color: var(--ivory); }
-.btn-primary:hover { background: var(--cocoa-deep); }
-.btn-ghost { border-color: var(--cocoa); color: var(--cocoa); }
-.btn-ghost:hover { background: var(--cocoa); color: var(--ivory); }
+.btn-primary { background: var(--olive-strong); color: var(--cream); }
+.btn-primary:hover { background: var(--olive-deep); }
+.btn-ghost { border-color: var(--olive-strong); color: var(--olive-strong); }
+.btn-ghost:hover { background: var(--olive-strong); color: var(--cream); }
 .btn-sm { padding: 0.65rem 1.2rem; font-size: 0.75rem; }
 .btn-block { width: 100%; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 2rem; }
 
 
 /* Cards */
-.card { background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius); }
+.card { background: var(--tint); border: 1px solid var(--line); border-radius: var(--radius); }

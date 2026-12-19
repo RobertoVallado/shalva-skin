@@ -1,6 +1,6 @@
-.services { background: var(--cream); }
+.services { background: var(--tint); }
 .service-list { list-style: none; padding: 0; margin: 0; }
-.service-card { background: var(--ivory); padding: 1.8rem; }
+.service-card { background: var(--cream); padding: 1.8rem; }
 .service-card h3 { font-size: 1.4rem; margin-bottom: 0.4rem; }
 .service-card p { margin: 0; font-size: 0.97rem; }
 .services-cta { display: flex; justify-content: center; margin-top: 3rem; }

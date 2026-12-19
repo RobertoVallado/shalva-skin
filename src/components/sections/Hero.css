@@ -1,7 +1,7 @@
 .hero {
   background:
-    radial-gradient(60% 70% at 85% 30%, rgb(var(--blush-rgb) / 0.6), transparent 70%),
-    radial-gradient(50% 60% at 10% 90%, rgb(var(--sage-rgb) / 0.25), transparent 70%),
+    radial-gradient(60% 70% at 85% 30%, rgb(var(--sage-rgb) / 0.2), transparent 70%),
+    radial-gradient(50% 60% at 10% 90%, rgb(var(--sage-rgb) / 0.14), transparent 70%),
     var(--cream);
   padding: clamp(3.5rem, 8vw, 6.5rem) 0 clamp(4rem, 8vw, 7rem);
   overflow: hidden;
@@ -15,7 +15,7 @@
   width: min(380px, 80vw);
   aspect-ratio: 3 / 4;
   border-radius: var(--radius-pill) var(--radius-pill) var(--radius-lg) var(--radius-lg);
-  background: linear-gradient(170deg, var(--blush) 0%, var(--sand) 55%, var(--clay) 130%);
+  background: linear-gradient(170deg, var(--tint), var(--sage));
   box-shadow: var(--shadow);
   overflow: hidden;
 }

@@ -10,23 +10,23 @@
   height: 56px;
   border: 0;
   border-radius: 50%;
-  background: var(--cocoa);
-  color: var(--ivory);
+  background: var(--olive-strong);
+  color: var(--cream);
   display: grid;
   place-items: center;
   cursor: pointer;
-  box-shadow: 0 12px 28px -10px rgb(var(--cocoa-rgb) / 0.55);
+  box-shadow: 0 12px 28px -10px rgb(var(--olive-strong-rgb) / 0.55);
   transition: background 0.25s, transform 0.25s;
 }
-.bubble-toggle:hover { background: var(--cocoa-deep); transform: translateY(-2px); }
-.bubble-toggle:focus-visible { outline: 2px solid var(--clay); outline-offset: 3px; }
+.bubble-toggle:hover { background: var(--olive-deep); transform: translateY(-2px); }
+.bubble-toggle:focus-visible { outline: 2px solid var(--olive); outline-offset: 3px; }
 
 .bubble-panel {
   position: absolute;
   right: 0;
   bottom: calc(100% + 14px);
   width: min(300px, calc(100vw - 3rem));
-  background: var(--ivory);
+  background: var(--cream);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
@@ -38,9 +38,9 @@
 }
 .bubble-panel[data-open="true"] { opacity: 1; transform: none; visibility: visible; transition-delay: 0s; }
 
-.bubble-head { background: var(--sage-deep); color: var(--ivory); padding: 1rem 1.2rem; }
+.bubble-head { background: var(--olive-strong); color: var(--cream); padding: 1rem 1.2rem; }
 .bubble-heading { font-family: var(--serif); font-size: 1.25rem; color: inherit; margin: 0; }
-.bubble-sub { font-size: 0.8rem; color: rgb(var(--ivory-rgb) / 0.75); margin: 0.15rem 0 0; }
+.bubble-sub { font-size: 0.8rem; color: rgb(var(--cream-rgb) / 0.75); margin: 0.15rem 0 0; }
 
 .bubble-options { padding: 0.4rem; }
 .bubble-option {
@@ -51,14 +51,14 @@
   border-radius: var(--radius-sm);
   transition: background 0.15s;
 }
-.bubble-option:hover, .bubble-option:focus-visible { background: var(--cream); outline: none; }
+.bubble-option:hover, .bubble-option:focus-visible { background: var(--tint); outline: none; }
 .bubble-icon {
   width: 40px;
   height: 40px;
   flex-shrink: 0;
   border-radius: 50%;
-  background: rgb(var(--clay-rgb) / 0.18);
-  color: var(--cocoa);
+  background: rgb(var(--sage-rgb) / 0.18);
+  color: var(--olive-strong);
   display: grid;
   place-items: center;
 }
