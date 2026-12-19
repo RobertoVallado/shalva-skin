@@ -12,7 +12,9 @@ const EMAIL_RE = /^\S+@\S+\.\S+$/;
 
 export default function ContactForm() {
   const { t } = useTranslation();
-  const [state, handleSubmit] = useForm(SITE.formspreeId);
+  // Until settings.json has a Formspree id, submissions fail gracefully and show the
+  // "try WhatsApp" error instead of crashing (useForm requires a non-empty key).
+  const [state, handleSubmit] = useForm(SITE.formspreeId || "not-configured");
   const [errors, setErrors] = useState<Errors>({});
   const successRef = useRef<HTMLDivElement>(null);
 

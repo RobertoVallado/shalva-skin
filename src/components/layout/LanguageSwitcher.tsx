@@ -19,7 +19,7 @@ export default function LanguageSwitcher() {
   };
 
   return (
-    <nav className="lang-switch" aria-label={t("header.language")}>
+    <div className="lang-switch" role="group" aria-label={t("header.language")}>
       {LANGUAGES.map((lng) => (
         <a
           key={lng}
@@ -32,6 +32,6 @@ export default function LanguageSwitcher() {
           {lng.toUpperCase()}
         </a>
       ))}
-    </nav>
+    </div>
   );
 }

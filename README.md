@@ -25,10 +25,10 @@ npm run deploy   # builds, then publishes dist/ to the gh-pages branch
 
 ```
 src/
-  config/      site.ts (business details, links), sections.ts (anchors + nav), pages.ts (one page per language)
+  config/      settings.json (editable business values), site.ts (reads settings, builds links), sections.ts (anchors + nav), pages.ts (one page per language)
   data/        language-neutral content: treatment ids, opening hours, photos
   i18n/        i18next setup, language URLs, typed keys, locales/{es,en}.json
-  seo/         head.ts: per-language meta, hreflang, Open Graph, geo tags, schema.org BeautySalon
+  seo/         head.ts: per-language meta, hreflang, Open Graph, geo tags, schema.org HealthAndBeautyBusiness
   entry-server.tsx  render used by scripts/prerender.mjs
   hooks/       useScrolled
   components/
@@ -36,21 +36,38 @@ src/
     sections/  Hero, Services, About, Contact
     ui/        Section, SectionHeading, Logo, Anchor, WhatsAppLink, Icon, Photo
     forms/     ContactForm, Field
-  styles/      tokens, base, layout, shared ui classes (component CSS is colocated)
+  styles/      fonts (self-hosted), tokens, base, layout, shared ui classes (component CSS is colocated)
+  assets/      brand (logo SVGs), photos (WebP), fonts (woff2)
 ```
 
 ## SEO
 
-Targets searches for Mérida, Yucatán. `npm run build` writes `dist/index.html` (es-MX) and `dist/en/index.html` (en). Each has its own title, description, canonical URL, hreflang alternates, Open Graph tags, geo tags and schema.org `BeautySalon` structured data, all generated from `src/config/site.ts`, `src/data/*` and the locales. The build also writes `sitemap.xml`. `robots.txt` lives in `public/`.
+Targets searches for Mérida, Yucatán. `npm run build` writes `dist/index.html` (es-MX) and `dist/en/index.html` (en). Each has its own title, description, canonical URL, hreflang alternates, Open Graph and Twitter tags (share image `public/og.jpg`, 1200x630), geo tags and schema.org `HealthAndBeautyBusiness` structured data, all generated from `src/config/settings.json`, `src/data/*` and the locales. The build also writes `sitemap.xml`. `robots.txt` lives in `public/`.
 
 Shalva is a home-service (service-area) business, so the structured data lists the area served (Mérida, Yucatán) instead of a street address. Then submit the sitemap in Google Search Console and create a Google Business Profile with the same name, address and phone.
+
+## App settings
+
+All business values live in `src/config/settings.json`. Edit that file and rebuild; nothing else needs to change.
+
+| Key | What it is |
+|---|---|
+| `phone.whatsapp` | WhatsApp number with country code, digits only (`529991341180`) |
+| `phone.display` | How the number is shown on the page (`999 134 1180`) |
+| `email` | Contact email. Leave `""` to hide it everywhere |
+| `instagram` | Instagram handle without `@`. Leave `""` to hide it everywhere |
+| `formspreeId` | Formspree form id (the part after `/f/`). Until set, the form shows an error on submit |
+| `areasServed` | Cities served, used in the structured data. The first one is the locality |
+| `hours` | Opening hours: `days` is a key in `contact.days` in the locales, `opens`/`closes` are 24h times |
+| `siteUrl`, `businessName` | Canonical URL and business name |
+
+Fonts (Cormorant Garamond, Karla) are self-hosted in `src/assets/fonts/` and preloaded, so no request goes to Google Fonts.
 
 ## Editing content
 
 - Copy for both languages: `src/i18n/locales/{es,en}.json`. Keys are type-checked, and both files must have the same keys.
 - Add or reorder a treatment: edit the id list in `src/data/services.ts` and add `services.items.<id>` (name, text) to both locales.
 - The site's goal is contact, not sales: no prices are listed, and every call to action opens WhatsApp or goes to the contact form.
-- Business details (WhatsApp, email, Instagram, Formspree id): `src/config/site.ts`
 
 ## Deploy
 

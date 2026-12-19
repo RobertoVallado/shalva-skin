@@ -1,0 +1,35 @@
+/* Self-hosted, Latin-subset variable fonts (SIL Open Font License), weights 400-600. */
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("../assets/fonts/cormorant-garamond-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: italic;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("../assets/fonts/cormorant-garamond-italic-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Karla";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("../assets/fonts/karla-latin.woff2") format("woff2");
+}
+
+/* Size-matched system fallbacks to limit layout shift while the web fonts load. */
+@font-face {
+  font-family: "Cormorant Fallback";
+  src: local("Georgia"), local("Times New Roman");
+  size-adjust: 86%;
+  ascent-override: 105%;
+}
+@font-face {
+  font-family: "Karla Fallback";
+  src: local("Arial"), local("Helvetica");
+  size-adjust: 97%;
+}

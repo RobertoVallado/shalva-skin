@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useScrolled } from "../../hooks/useScrolled";
+import Icon from "../ui/Icon";
 import Logo from "../ui/Logo";
 import WhatsAppLink from "../ui/WhatsAppLink";
 import LanguageSwitcher from "./LanguageSwitcher";
@@ -19,6 +20,10 @@ export default function Header() {
     <header className={`site-header ${scrolled ? "scrolled" : ""}`}>
       <div className="container header-inner">
         <Logo onClick={close} />
+
+        <WhatsAppLink className="header-whatsapp" aria-label={t("common.whatsapp")}>
+          <Icon name="chat" size={22} />
+        </WhatsAppLink>
 
         <button
           type="button"

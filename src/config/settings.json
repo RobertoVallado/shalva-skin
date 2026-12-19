@@ -1,0 +1,17 @@
+{
+  "siteUrl": "https://shalvaskinstudio.com",
+  "businessName": "Shalva Skin Studio",
+  "phone": {
+    "whatsapp": "529991341180",
+    "display": "999 134 1180"
+  },
+  "email": "",
+  "instagram": "",
+  "formspreeId": "",
+  "areasServed": ["Mérida"],
+  "hours": [
+    { "days": "monWedFri", "dayOfWeek": ["Monday", "Wednesday", "Friday"], "opens": "16:00", "closes": "19:00" },
+    { "days": "sat", "dayOfWeek": ["Saturday"], "opens": "09:00", "closes": "19:00" },
+    { "days": "sun", "dayOfWeek": ["Sunday"], "opens": "15:00", "closes": "19:00" }
+  ]
+}

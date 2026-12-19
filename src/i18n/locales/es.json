@@ -2,7 +2,8 @@
   "meta": {
     "title": "Shalva Skin Studio",
     "description": "Tratamientos faciales a domicilio en Mérida, Yucatán: limpieza profunda, alta frecuencia, Hi-fu y masaje de pies. Agenda tu cita por WhatsApp.",
-    "ogDescription": "Tratamientos faciales a domicilio en Mérida, Yucatán."
+    "ogDescription": "Tratamientos faciales a domicilio en Mérida, Yucatán.",
+    "ogImageAlt": "Logotipo de Shalva Skin Studio"
   },
   "common": {
     "book": "Agenda tu cita",
@@ -33,21 +34,22 @@
     "items": {
       "deepCleanse": {
         "name": "Limpieza profunda",
-        "text": "Limpia y renueva tu piel."
+        "text": "Limpieza facial que retira impurezas y células muertas para renovar tu piel."
       },
       "highFrequency": {
         "name": "Limpieza + alta frecuencia",
-        "text": "Purifica y revitaliza tu piel."
+        "text": "Limpieza profunda complementada con alta frecuencia, que ayuda a purificar y revitalizar la piel."
       },
       "hifu": {
         "name": "Limpieza + Hi-fu",
-        "text": "Ayuda a reafirmar y revitalizar."
+        "text": "Limpieza profunda con Hi-fu, ultrasonido focalizado que ayuda a reafirmar y revitalizar la piel."
       },
       "footMassage": {
         "name": "Masaje de pies",
-        "text": "Alivia el cansancio y relaja."
+        "text": "Masaje relajante que alivia el cansancio de tus pies y te ayuda a descansar."
       }
-    }
+    },
+    "title": "Faciales a domicilio en Mérida"
   },
   "about": {
     "title": "Shalva significa serenidad",
@@ -55,7 +57,7 @@
     "signature": "El equipo de Shalva"
   },
   "photos": {
-    "hero": "Tratamiento facial con mascarilla a domicilio en Mérida, Yucatán",
+    "hero": "Aplicación de mascarilla facial con brocha",
     "about": "Cepillo facial de madera, jabón, vela y flores blancas sobre mármol"
   },
   "contact": {

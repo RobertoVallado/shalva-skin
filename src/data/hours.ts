@@ -1,12 +1,16 @@
-// Opening hours (24h): drives the Contact section and schema.org openingHours.
-export const HOURS = [
-  { days: "monWedFri", dayOfWeek: ["Monday", "Wednesday", "Friday"], opens: "16:00", closes: "19:00" },
-  { days: "sat", dayOfWeek: ["Saturday"], opens: "09:00", closes: "19:00" },
-  { days: "sun", dayOfWeek: ["Sunday"], opens: "15:00", closes: "19:00" },
-] as const;
+import settings from "../config/settings.json";
 
-/** "16:00" -> "4:00 pm", matching the studio's printed materials. */
+/** Day-group keys must match contact.days.<key> in the locales. */
+type DayGroup = "monWedFri" | "sat" | "sun";
+type Hours = { days: DayGroup; dayOfWeek: string[]; opens: string; closes: string };
+
+/** Opening hours (24h), from settings.json. Drives the Contact section and schema.org. */
+export const HOURS = settings.hours as Hours[];
+
+const NBSP = "\u00a0";
+
+/** "16:00" -> "4:00 pm" (non-breaking, so times never wrap mid-way). */
 export const to12h = (time: string) => {
   const [h, m] = time.split(":").map(Number);
-  return `${h % 12 || 12}:${String(m).padStart(2, "0")} ${h < 12 ? "am" : "pm"}`;
+  return `${h % 12 || 12}:${String(m).padStart(2, "0")}${NBSP}${h < 12 ? "am" : "pm"}`;
 };

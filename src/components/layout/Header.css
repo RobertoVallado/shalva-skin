@@ -8,7 +8,7 @@
   transition: border-color 0.3s, box-shadow 0.3s;
 }
 .site-header.scrolled { border-color: var(--line); box-shadow: 0 6px 24px -18px rgb(var(--olive-strong-rgb) / 0.4); }
-.header-inner { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; height: var(--header-h); }
 
 .main-nav { display: flex; align-items: center; gap: 1.8rem; font-size: 0.95rem; }
 .main-nav > a:not(.btn) { position: relative; }
@@ -38,7 +38,21 @@
 }
 .lang-switch a[aria-current="page"] { background: var(--tint); color: var(--olive-strong); font-weight: 600; }
 
-.hamburger { display: none; background: none; border: 0; padding: 8px; cursor: pointer; }
+.hamburger { display: none; flex-shrink: 0; width: 44px; height: 44px; background: none; border: 0; padding: 10px; cursor: pointer; }
+
+/* Compact booking button, shown next to the menu on small screens. */
+.header-whatsapp {
+  display: none;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  margin-left: auto;
+  border-radius: 50%;
+  background: var(--olive-strong);
+  color: var(--cream);
+  place-items: center;
+}
+.header-whatsapp:hover { background: var(--olive-deep); }
 .hamburger span { display: block; width: 24px; height: 1.5px; background: var(--olive-strong); margin: 5px 0; transition: transform 0.3s, opacity 0.3s; }
 .hamburger[aria-expanded="true"] span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
 .hamburger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
@@ -46,6 +60,8 @@
 
 @media (max-width: 980px) {
   .hamburger { display: block; }
+  .header-whatsapp { display: grid; }
+  .lang-switch a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem; }
   .main-nav {
     position: absolute;
     top: var(--header-h);

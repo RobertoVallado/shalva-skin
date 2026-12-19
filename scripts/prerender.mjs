@@ -1,6 +1,7 @@
 // Writes one static HTML page per language plus sitemap.xml, after `vite build` (client)
 // and `vite build --ssr` (server bundle in dist-ssr/).
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { execSync } from "node:child_process";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -23,12 +24,18 @@ for (const { lng, path } of PAGES) {
   console.log(`prerendered ${path} (${lng})`);
 }
 
-const today = new Date().toISOString().slice(0, 10);
+// lastmod = date of the last commit (content changes), not the build date; omitted outside git.
+let lastmod = "";
+try {
+  lastmod = execSync("git log -1 --format=%cs", { cwd: root }).toString().trim();
+} catch {
+  /* not a git checkout */
+}
 const alternates = PAGES.map(
   ({ lng }) => `    <xhtml:link rel="alternate" hreflang="${lng === "es" ? "es-MX" : lng}" href="${pageUrl(lng)}" />`
 ).join("\n");
 const urls = PAGES.map(
-  ({ lng }) => `  <url>\n    <loc>${pageUrl(lng)}</loc>\n    <lastmod>${today}</lastmod>\n${alternates}\n  </url>`
+  ({ lng }) => `  <url>\n    <loc>${pageUrl(lng)}</loc>\n${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ""}${alternates}\n  </url>`
 ).join("\n");
 await writeFile(
   join(dist, "sitemap.xml"),

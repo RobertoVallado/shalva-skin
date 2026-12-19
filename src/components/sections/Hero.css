@@ -26,7 +26,10 @@
 }
 
 @media (max-width: 760px) {
-  .hero-grid { grid-template-columns: 1fr; }
+  .hero { padding: 1.5rem 0 3.5rem; }
+  .hero-grid { grid-template-columns: 1fr; gap: 1.75rem; }
   .hero-visual { order: -1; }
-  .arch { width: min(280px, 70vw); }
+  /* Short, wide arch so the headline and booking button fit on the first screen. */
+  .arch { width: 100%; max-width: 420px; aspect-ratio: auto; height: clamp(170px, 27vh, 250px); }
+  .arch .photo { object-position: 50% 45%; }
 }

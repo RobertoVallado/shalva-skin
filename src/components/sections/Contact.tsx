@@ -34,7 +34,7 @@ export default function Contact() {
             <dd>
               {HOURS.map((h) => (
                 <span key={h.days} className="block">
-                  {t(`contact.days.${h.days}`)} ·{" "}
+                  {t(`contact.days.${h.days}`)}{"\u00a0· "}
                   {t("contact.timeRange", { opens: to12h(h.opens), closes: to12h(h.closes) })}
                 </span>
               ))}

@@ -1,3 +1,9 @@
 .logo { display: inline-flex; align-items: center; gap: 0.7rem; }
 .logo-emblem { width: 52px; height: auto; }
 .logo-wordmark { width: 128px; height: auto; }
+.logo { min-width: 0; }
+@media (max-width: 380px) {
+  .logo { gap: 0.5rem; }
+  .logo-emblem { width: 42px; }
+  .logo-wordmark { width: 104px; }
+}

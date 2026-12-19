@@ -14,7 +14,7 @@ export default function Footer() {
     <footer id={FOOTER_ID} className="site-footer">
       <div className="container footer-grid">
         <div>
-          <Logo variant="light" />
+          <Logo variant="light" lazy />
           <p className="footer-tagline">{t("footer.tagline")}</p>
           <p>{t("footer.location")}</p>
         </div>
@@ -23,8 +23,8 @@ export default function Footer() {
         </nav>
         <div>
           <WhatsAppLink>WhatsApp</WhatsAppLink>
-          <Anchor href={SITE.links.instagram}>Instagram</Anchor>
-          <Anchor href={SITE.links.email}>{SITE.email}</Anchor>
+          {SITE.links.instagram && <Anchor href={SITE.links.instagram}>Instagram</Anchor>}
+          {SITE.links.email && <Anchor href={SITE.links.email} className="footer-email">{SITE.email}</Anchor>}
         </div>
       </div>
       <div className="container footer-bottom" suppressHydrationWarning>

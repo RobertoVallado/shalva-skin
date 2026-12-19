@@ -1,4 +1,6 @@
+.contact-bubble[data-hidden="true"] { opacity: 0; visibility: hidden; transform: translateY(12px); }
 .contact-bubble {
+  transition: opacity 0.25s, transform 0.25s, visibility 0s;
   position: fixed;
   right: 1.5rem;
   bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));

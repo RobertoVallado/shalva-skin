@@ -25,6 +25,7 @@ export default function Photo({ id, className = "", priority = false }: Props) {
       alt={t(`photos.${id}`)}
       loading={priority ? "eager" : "lazy"}
       decoding={priority ? "sync" : "async"}
+      {...(priority ? { fetchpriority: "high" } : {})}
     />
   );
 }

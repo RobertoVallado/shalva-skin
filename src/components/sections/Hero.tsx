@@ -10,8 +10,8 @@ export default function Hero() {
     <section id={SECTION_IDS.home} className="hero">
       <div className="container hero-grid">
         <div className="hero-copy">
-          <p className="eyebrow label">{t("hero.eyebrow")}</p>
           <h1>
+            <span className="eyebrow label">{t("hero.eyebrow")}</span>
             {t("hero.titleA")}
             <br />
             {t("hero.titleB")} <em>{t("hero.titleAccent")}</em>

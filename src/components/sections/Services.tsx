@@ -10,8 +10,8 @@ export default function Services() {
 
   return (
     <Section anchor="services" className="services">
-      <SectionHeading align="center" title={t("sections.services")} subtitle={t("services.subtitle")} />
-      <ul className="card-grid cols-3 service-list">
+      <SectionHeading align="center" title={t("services.title")} subtitle={t("services.subtitle")} />
+      <ul className="card-grid service-list">
         {SERVICES.map((id) => (
           <li key={id} className="card service-card">
             <h3>{t(`services.items.${id}.name`)}</h3>

@@ -8,7 +8,7 @@
   font-weight: 500;
 }
 
-.eyebrow { font-size: 0.78rem; letter-spacing: 0.22em; color: var(--olive-strong); margin-bottom: 1.1rem; }
+.eyebrow { display: block; font-family: var(--sans); font-size: 0.78rem; line-height: 1.5; letter-spacing: 0.22em; color: var(--olive-strong); margin-bottom: 1.1rem; }
 
 /* Section heading */
 .section-head { max-width: 40rem; margin-bottom: 3rem; }
@@ -44,6 +44,9 @@
 .btn-sm { padding: 0.65rem 1.2rem; font-size: 0.75rem; }
 .btn-block { width: 100%; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 2rem; }
+@media (max-width: 380px) {
+  .btn { padding: 0.95rem 1.3rem; letter-spacing: 0.1em; }
+}
 
 
 /* Cards */

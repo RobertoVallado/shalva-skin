@@ -12,14 +12,15 @@ const ART = {
   light: { emblem: emblemLight, wordmark: wordmarkLight },
 };
 
-type Props = { variant?: keyof typeof ART; onClick?: () => void };
+type Props = { variant?: keyof typeof ART; lazy?: boolean; onClick?: () => void };
 
-export default function Logo({ variant = "dark", onClick }: Props) {
+export default function Logo({ variant = "dark", lazy = false, onClick }: Props) {
   const art = ART[variant];
+  const loading = lazy ? "lazy" : undefined;
   return (
     <a href={sectionHref("home")} className="logo" onClick={onClick} aria-label={SITE.name}>
-      <img className="logo-emblem" src={art.emblem} width={1116} height={1080} alt="" />
-      <img className="logo-wordmark" src={art.wordmark} width={2040} height={720} alt="" />
+      <img className="logo-emblem" src={art.emblem} width={1116} height={1080} alt="" loading={loading} />
+      <img className="logo-wordmark" src={art.wordmark} width={2040} height={720} alt="" loading={loading} />
     </a>
   );
 }

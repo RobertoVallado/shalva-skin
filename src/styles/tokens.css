@@ -23,8 +23,8 @@
   --line: rgb(var(--olive-strong-rgb) / 0.16);
 
   /* Type */
-  --serif: "Cormorant Garamond", Georgia, serif;
-  --sans: "Karla", system-ui, sans-serif;
+  --serif: "Cormorant Garamond", "Cormorant Fallback", Georgia, serif;
+  --sans: "Karla", "Karla Fallback", system-ui, sans-serif;
   --tracking: 0.16em;
 
   /* Shape & depth */

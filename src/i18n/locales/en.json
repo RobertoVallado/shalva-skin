@@ -2,7 +2,8 @@
   "meta": {
     "title": "Shalva Skin Studio",
     "description": "At-home facial treatments in Mérida, Yucatán: deep cleanse, high frequency, Hi-fu and foot massage. Book on WhatsApp.",
-    "ogDescription": "At-home facial treatments in Mérida, Yucatán."
+    "ogDescription": "At-home facial treatments in Mérida, Yucatán.",
+    "ogImageAlt": "Shalva Skin Studio logo"
   },
   "common": {
     "book": "Book now",
@@ -33,21 +34,22 @@
     "items": {
       "deepCleanse": {
         "name": "Deep cleanse",
-        "text": "Cleanses and renews your skin."
+        "text": "A facial cleanse that removes impurities and dead skin cells to renew your skin."
       },
       "highFrequency": {
         "name": "Cleanse + high frequency",
-        "text": "Purifies and revitalizes your skin."
+        "text": "A deep cleanse finished with high frequency, which helps purify and revitalize the skin."
       },
       "hifu": {
         "name": "Cleanse + Hi-fu",
-        "text": "Helps firm and revitalize."
+        "text": "A deep cleanse with Hi-fu, focused ultrasound that helps firm and revitalize the skin."
       },
       "footMassage": {
         "name": "Foot massage",
-        "text": "Relieves tiredness and relaxes."
+        "text": "A relaxing massage that eases tired feet and helps you unwind."
       }
-    }
+    },
+    "title": "At-home facials in Mérida"
   },
   "about": {
     "title": "Shalva means serenity",
@@ -55,7 +57,7 @@
     "signature": "The Shalva team"
   },
   "photos": {
-    "hero": "At-home facial mask treatment in Mérida, Yucatán",
+    "hero": "Facial mask being applied with a brush",
     "about": "Wooden face brush, soap, candle and white flowers on marble"
   },
   "contact": {

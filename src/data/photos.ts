@@ -12,7 +12,7 @@ export const PHOTOS = {
     ],
     width: 800,
     height: 1067,
-    sizes: "(max-width: 760px) 70vw, 380px",
+    sizes: "(max-width: 760px) 92vw, 380px",
   },
   about: {
     sources: [
