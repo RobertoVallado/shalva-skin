@@ -6,11 +6,23 @@ export const LANGUAGES = ["es", "en"] as const;
 export type Language = (typeof LANGUAGES)[number];
 export const DEFAULT_LANGUAGE: Language = "es";
 
-/** Each language has its own URL so search engines can index both. Spanish is the root. */
-export const LANGUAGE_META: Record<Language, { path: string; htmlLang: string; ogLocale: string }> = {
-  es: { path: "/", htmlLang: "es-MX", ogLocale: "es_MX" },
-  en: { path: "/en/", htmlLang: "en", ogLocale: "en_US" },
-};
+/** The folder the site is served from: "/" on its own domain, "/repo/" on a GitHub Pages project URL. */
+export const BASE = import.meta.env.BASE_URL;
+
+/**
+ * Each language has its own URL so search engines can index both. Spanish is the root.
+ * `route` is relative to the site root; `path` is the full path including BASE.
+ */
+const meta = (route: string, htmlLang: string, ogLocale: string) => ({
+  route,
+  path: BASE + route.slice(1),
+  htmlLang,
+  ogLocale,
+});
+export const LANGUAGE_META = {
+  es: meta("/", "es-MX", "es_MX"),
+  en: meta("/en/", "en", "en_US"),
+} satisfies Record<Language, ReturnType<typeof meta>>;
 
 export const languageFromPath = (pathname: string): Language =>
   LANGUAGES.find((lng) => lng !== DEFAULT_LANGUAGE && pathname.startsWith(LANGUAGE_META[lng].path)) ??

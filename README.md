@@ -17,8 +17,7 @@ Built from the [personal-hub react landing page](https://github.com/RobertoValla
 ```bash
 npm install
 npm run dev      # http://localhost:5173
-npm run build
-npm run deploy   # builds, then publishes dist/ to the gh-pages branch
+npm run build    # writes dist/
 ```
 
 ## Structure
@@ -42,7 +41,7 @@ src/
 
 ## SEO
 
-Targets searches for Mérida, Yucatán. `npm run build` writes `dist/index.html` (es-MX) and `dist/en/index.html` (en). Each has its own title, description, canonical URL, hreflang alternates, Open Graph and Twitter tags (share image `public/og.jpg`, 1200x630), geo tags and schema.org `HealthAndBeautyBusiness` structured data, all generated from `src/config/settings.json`, `src/data/*` and the locales. The build also writes `sitemap.xml`. `robots.txt` lives in `public/`.
+Targets searches for Mérida, Yucatán. `npm run build` writes `dist/index.html` (es-MX) and `dist/en/index.html` (en). Each has its own title, description, canonical URL, hreflang alternates, Open Graph and Twitter tags (share image `public/og.jpg`, 1200x630), geo tags and schema.org `HealthAndBeautyBusiness` structured data, all generated from `src/config/settings.json`, `src/data/*` and the locales. The build also writes `sitemap.xml` and a `robots.txt` that points to it.
 
 Shalva is a home-service (service-area) business, so the structured data lists the area served (Mérida, Yucatán) instead of a street address. Then submit the sitemap in Google Search Console and create a Google Business Profile with the same name, address and phone.
 
@@ -71,9 +70,16 @@ Fonts (Cormorant Garamond, Karla) are self-hosted in `src/assets/fonts/` and pre
 
 ## Deploy
 
-1. Run `npm run deploy`.
-2. In the repo settings, under Pages, set the source to the `gh-pages` branch.
-3. At the DNS provider, point `shalvaskinstudio.com` to GitHub Pages: A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, plus a `www` CNAME to `robertovallado.github.io`.
+Every push to `main` builds and publishes the site with GitHub Actions (`.github/workflows/deploy.yml`). Pages is set to deploy from GitHub Actions.
+
+Until the domain is ready, the site is served at https://robertovallado.github.io/shalva-skin/. The repo variable `SITE_URL` (Settings > Secrets and variables > Actions > Variables) is set to that URL, so links, canonical URLs, the sitemap and the share image all point there. To build locally for it: `VITE_SITE_URL=https://robertovallado.github.io/shalva-skin npm run build`.
+
+To switch to shalvaskinstudio.com:
+
+1. At the DNS provider: A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, plus a `www` CNAME to `robertovallado.github.io`.
+2. In Settings > Pages, enter `shalvaskinstudio.com` as the custom domain, then tick Enforce HTTPS once the certificate is issued. (With Actions deploys, `public/CNAME` is kept only as a record; GitHub uses the setting.)
+3. Delete the `SITE_URL` repo variable and rerun the workflow (Actions > Deploy to GitHub Pages > Run workflow). The build then uses `siteUrl` from `src/config/settings.json`.
+4. Submit `https://shalvaskinstudio.com/sitemap.xml` in Google Search Console.
 
 ## Brand assets
 

@@ -7,7 +7,8 @@ import settings from "./settings.json";
 const { phone, email, instagram } = settings;
 
 export const SITE = {
-  url: settings.siteUrl,
+  /** Public URL, no trailing slash. VITE_SITE_URL (set at build time) overrides settings.json. */
+  url: (import.meta.env.VITE_SITE_URL || settings.siteUrl).replace(/\/$/, ""),
   name: settings.businessName,
   phone: `+${phone.whatsapp}`,
   phoneDisplay: phone.display,

@@ -9,13 +9,13 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dist = join(root, "dist");
 const ssrDir = join(root, "dist-ssr");
 
-const { render, PAGES, pageUrl } = await import(pathToFileURL(join(ssrDir, "entry-server.js")).href);
+const { render, PAGES, pageUrl, BASE, SITE } = await import(pathToFileURL(join(ssrDir, "entry-server.js")).href);
 const template = await readFile(join(dist, "index.html"), "utf8");
 const manifest = JSON.parse(await readFile(join(dist, ".vite", "manifest.json"), "utf8"));
 // Preload the page's own locale chunk so hydration does not wait on a second round trip.
 const localePreload = (lng) => {
   const chunk = manifest[`src/i18n/locales/${lng}.json`];
-  return chunk ? `\n    <link rel="modulepreload" href="/${chunk.file}" />` : "";
+  return chunk ? `\n    <link rel="modulepreload" href="${BASE}${chunk.file}" />` : "";
 };
 
 for (const { lng, path } of PAGES) {
@@ -48,6 +48,9 @@ await writeFile(
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls}\n</urlset>\n`
 );
 console.log("wrote sitemap.xml");
+
+await writeFile(join(dist, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE.url}/sitemap.xml\n`);
+console.log("wrote robots.txt");
 
 await rm(ssrDir, { recursive: true, force: true });
 await rm(join(dist, ".vite"), { recursive: true, force: true });
