@@ -1,0 +1,18 @@
+.container { width: min(var(--container), 100% - 3rem); margin-inline: auto; }
+.section { padding: clamp(4.5rem, 9vw, 7.5rem) 0; }
+
+/* Two-column split (stacks on mobile) */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 6vw, 5rem); align-items: center; }
+.split.align-start { align-items: start; }
+
+/* Responsive card grids */
+.card-grid { display: grid; gap: 1.6rem; }
+.card-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.card-grid.cols-4 { grid-template-columns: repeat(4, 1fr); }
+
+@media (max-width: 980px) {
+  .card-grid.cols-3, .card-grid.cols-4 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 760px) {
+  .split, .card-grid.cols-3, .card-grid.cols-4 { grid-template-columns: 1fr; }
+}

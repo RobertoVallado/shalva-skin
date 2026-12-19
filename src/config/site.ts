@@ -1,15 +1,17 @@
-// Business details — replace the placeholders before going live.
-export const SITE = {
-  name: "Shalva Skin Studio",
-  url: "https://shalvaskinstudio.com",
-  // International format, digits only (used for wa.me links). PLACEHOLDER.
-  whatsapp: "5210000000000",
-  phoneDisplay: "+52 000 000 0000",
-  email: "hola@shalvaskinstudio.com",
-  instagram: "shalvaskinstudio",
-  // Formspree form id (https://formspree.io). PLACEHOLDER — create one for this site.
-  formspreeId: "YOUR_FORM_ID",
-};
+// Business details. Values marked PLACEHOLDER must be replaced before launch.
+const whatsapp = "5210000000000"; // PLACEHOLDER: international format, digits only
+const email = "hola@shalvaskinstudio.com";
+const instagram = "shalvaskinstudio";
 
-export const whatsappLink = (message: string) =>
-  `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(message)}`;
+export const SITE = {
+  brand: { mark: "Shalva", sub: "Skin Studio" },
+  name: "Shalva Skin Studio",
+  email,
+  instagram,
+  formspreeId: "YOUR_FORM_ID", // PLACEHOLDER: create a form at formspree.io
+  links: {
+    email: `mailto:${email}`,
+    instagram: `https://instagram.com/${instagram}`,
+    whatsapp: (message: string) => `https://wa.me/${whatsapp}?text=${encodeURIComponent(message)}`,
+  },
+} as const;

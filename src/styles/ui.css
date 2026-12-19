@@ -1,0 +1,70 @@
+/* Utilities */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+.block { display: block; }
+
+/* Uppercase tracked label: eyebrows, tags, buttons, small headings */
+.label, .btn {
+  text-transform: uppercase;
+  letter-spacing: var(--tracking);
+  font-weight: 500;
+}
+
+/* ✦ ornament */
+.star::before, .eyebrow::before, .star-list li::before {
+  content: "✦";
+  color: var(--clay);
+  margin-right: 0.6em;
+}
+.eyebrow { font-size: 0.78rem; letter-spacing: 0.22em; color: var(--sage-deep); margin-bottom: 1.1rem; }
+.eyebrow::before { color: inherit; }
+.star-list { list-style: none; padding: 0; margin: 1.6rem 0 0; display: grid; gap: 0.7rem; }
+
+/* Section heading */
+.section-head { max-width: 40rem; margin-bottom: 3rem; }
+.section-head.center { text-align: center; margin-inline: auto; }
+.section-head.center .rule { margin-inline: auto; }
+.section-head.flush { margin-bottom: 0; }
+.rule { display: block; width: 56px; height: 1px; background: var(--clay); margin: 0.4rem 0 1.4rem; }
+.lead { font-size: 1.12rem; max-width: 34rem; }
+.section-head.center .lead { margin-inline: auto; }
+
+/* Auto-numbering (01, 02…) for direct children of .numbered */
+.numbered { counter-reset: item; }
+.numbered > * { counter-increment: item; }
+.counter { font-family: var(--serif); font-style: italic; }
+.counter::before { content: counter(item, decimal-leading-zero); }
+
+/* Buttons & links */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.95rem 1.8rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background 0.25s, color 0.25s, transform 0.25s;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn:disabled { opacity: 0.6; cursor: wait; }
+.btn-primary { background: var(--cocoa); color: var(--ivory); }
+.btn-primary:hover { background: var(--cocoa-deep); }
+.btn-ghost { border-color: var(--cocoa); color: var(--cocoa); }
+.btn-ghost:hover { background: var(--cocoa); color: var(--ivory); }
+.btn-light { background: var(--ivory); color: var(--cocoa); }
+.btn-light:hover { background: var(--white); }
+.btn-sm { padding: 0.65rem 1.2rem; font-size: 0.75rem; }
+.btn-block { width: 100%; }
+.btn-row { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 2rem; }
+
+.text-link { font-size: 0.82rem; color: var(--cocoa); border-bottom: 1px solid var(--clay); padding-bottom: 2px; }
+
+/* Cards */
+.card { background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius); }
+.card-hover { transition: transform 0.3s, box-shadow 0.3s, background 0.3s; }
+.card-hover:hover { transform: translateY(-4px); box-shadow: var(--shadow); }

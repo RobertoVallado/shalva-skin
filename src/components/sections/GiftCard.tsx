@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
-import { whatsappLink } from "../config/site";
+import WhatsAppLink from "../ui/WhatsAppLink";
+import "./GiftCard.css";
 
 export default function GiftCard() {
   const { t } = useTranslation();
@@ -10,9 +11,9 @@ export default function GiftCard() {
           <h2>{t("gift.title")}</h2>
           <p>{t("gift.text")}</p>
         </div>
-        <a className="btn btn-light" href={whatsappLink(t("whatsappGiftMessage"))} target="_blank" rel="noreferrer">
+        <WhatsAppLink intent="gift" className="btn btn-light">
           {t("gift.cta")}
-        </a>
+        </WhatsAppLink>
       </div>
     </section>
   );

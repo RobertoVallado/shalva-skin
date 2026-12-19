@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "title": "Shalva Skin Studio — Personalized skin care",
+    "description": "Personalized facials, skin treatments and wellness rituals at Shalva Skin Studio."
+  },
+  "common": {
+    "book": "Book now",
+    "bookConsultation": "Book a consultation",
+    "seeTreatments": "See treatments"
+  },
+  "sections": {
+    "services": "Treatments",
+    "process": "Our approach",
+    "about": "About",
+    "visit": "Visit us"
+  },
+  "whatsapp": {
+    "booking": "Hi Shalva, I'd like to book an appointment.",
+    "service": "Hi Shalva, I'd like to book: {{service}}.",
+    "gift": "Hi Shalva, I'd like a gift card."
+  },
+  "header": {
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language"
+  },
+  "promo": {
+    "text": "Give the gift of calm: gift cards available at the studio.",
+    "cta": "Request a gift card"
+  },
+  "hero": {
+    "eyebrow": "Personalized skin care",
+    "titleA": "Your skin changes.",
+    "titleB": "Your care",
+    "titleAccent": "should too.",
+    "subtitle": "At Shalva we listen to your skin first, then design a ritual just for it. Mindful treatments in a space made for slowing down.",
+    "badge": "Shalva · שלווה · serenity"
+  },
+  "intent": {
+    "title": "What are you looking for today?",
+    "subtitle": "Choose by how you want to feel, not by a treatment name.",
+    "items": {
+      "relax": {
+        "title": "I want to relax",
+        "text": "Slow rituals, soft scents and hands that melt the tension away.",
+        "link": "See rituals"
+      },
+      "skin": {
+        "title": "I want better skin",
+        "text": "Dark spots, texture, breakouts or sensitivity: treatments with a clear goal."
+      },
+      "first": {
+        "title": "It's my first visit",
+        "text": "Start with a consultation and discover what your skin really needs."
+      }
+    }
+  },
+  "services": {
+    "eyebrow": "The menu",
+    "subtitle": "Every session is tailored to how your skin is that day. No packages to decode.",
+    "book": "Book",
+    "duration": "Duration",
+    "note": "Final recommendations are always confirmed during your in-studio professional assessment.",
+    "items": {
+      "consultation": {
+        "name": "Skin consultation",
+        "tag": "First visit",
+        "text": "A professional skin analysis, a conversation about your habits and a clear care plan for home and studio."
+      },
+      "signature": {
+        "name": "Shalva signature facial",
+        "tag": "Signature",
+        "text": "Our flagship ritual: deep cleanse, gentle exfoliation, extractions, facial massage and a mask chosen for your skin."
+      },
+      "glow": {
+        "name": "Express glow facial",
+        "tag": "Radiance",
+        "text": "A short pause that brings back hydration and glow. Perfect before an event or between treatments."
+      },
+      "peel": {
+        "name": "Peel & renewal",
+        "tag": "Spots & texture",
+        "text": "A controlled chemical exfoliation to even out tone, refine pores and smooth texture."
+      },
+      "acne": {
+        "name": "Acne treatment",
+        "tag": "Balanced skin",
+        "text": "Cleansing, careful extractions and calming actives to reduce breakouts without stressing the skin."
+      },
+      "addons": {
+        "name": "Brows, lashes & dermaplaning",
+        "tag": "Add-ons",
+        "text": "Lash lift, tint and brow shaping or dermaplaning. On their own or as an add-on to your facial."
+      }
+    }
+  },
+  "process": {
+    "title": "Care that stays with you",
+    "steps": [
+      { "title": "We listen", "text": "We talk about your skin, your routine and how you want to feel." },
+      { "title": "We personalize", "text": "We choose techniques and products for what your skin needs today." },
+      { "title": "We treat", "text": "A mindful, unhurried ritual in a calm space." },
+      { "title": "We follow up", "text": "Home-care guidance and check-ins between every visit." }
+    ]
+  },
+  "about": {
+    "eyebrow": "Our philosophy",
+    "title": "Shalva means serenity",
+    "paragraphs": [
+      "We believe healthy skin starts with calm. That's why every appointment at Shalva is as much a pause as it is a treatment: a moment to breathe, unplug and reconnect with yourself.",
+      "We use gentle techniques and carefully chosen products, with no exaggerated promises. We want you to leave with glowing skin and the confidence to care for it."
+    ],
+    "signature": "— The Shalva team",
+    "values": [
+      "Listening before recommending",
+      "Products and techniques adapted to you",
+      "Real results, no pressure"
+    ]
+  },
+  "gift": {
+    "title": "Give a moment of calm",
+    "text": "Shalva gift cards are the perfect gesture for someone who deserves a pause.",
+    "cta": "Request on WhatsApp"
+  },
+  "visit": {
+    "title": "Your first conversation",
+    "subtitle": "Send us your questions or book directly. We're happy to help.",
+    "addressLabel": "Studio",
+    "address": "Address to be confirmed",
+    "hoursLabel": "Hours",
+    "days": {
+      "tueFri": "Tuesday – Friday",
+      "sat": "Saturday",
+      "sunMon": "Sunday & Monday"
+    },
+    "closed": "closed",
+    "byAppointment": "By appointment only.",
+    "contactLabel": "Contact",
+    "whatsapp": "Chat on WhatsApp"
+  },
+  "form": {
+    "title": "Send us a message",
+    "name": "Name",
+    "email": "Email",
+    "interest": "I'm interested in",
+    "interestDefault": "Choose an option",
+    "message": "Message",
+    "submit": "Send",
+    "sending": "Sending…",
+    "success": "Thank you! We received your message and will get back to you soon.",
+    "error": "We couldn't send your message. Please try again or reach us on WhatsApp.",
+    "nameRequired": "Name is required",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Please enter a valid email",
+    "messageRequired": "Message is required"
+  },
+  "footer": {
+    "tagline": "Serene skin, a calmer you.",
+    "explore": "Explore",
+    "follow": "Follow us",
+    "rights": "All rights reserved."
+  }
+}

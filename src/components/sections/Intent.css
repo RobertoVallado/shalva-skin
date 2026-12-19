@@ -1,0 +1,4 @@
+.intent-card { display: flex; flex-direction: column; gap: 0.3rem; padding: 2.2rem 2rem; }
+.intent-card p { flex: 1; }
+.intent-card .text-link { align-self: flex-start; }
+.intent-icon { font-size: 1.6rem; color: var(--clay); margin-bottom: 0.6rem; }

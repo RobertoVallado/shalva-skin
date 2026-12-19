@@ -1,12 +1,12 @@
-import Header from "./components/Header";
-import Hero from "./components/Hero";
-import Intent from "./components/Intent";
-import Services from "./components/Services";
-import Process from "./components/Process";
-import About from "./components/About";
-import GiftCard from "./components/GiftCard";
-import Visit from "./components/Visit";
-import Footer from "./components/Footer";
+import Footer from "./components/layout/Footer";
+import Header from "./components/layout/Header";
+import About from "./components/sections/About";
+import GiftCard from "./components/sections/GiftCard";
+import Hero from "./components/sections/Hero";
+import Intent from "./components/sections/Intent";
+import Process from "./components/sections/Process";
+import Services from "./components/sections/Services";
+import Visit from "./components/sections/Visit";
 
 export default function App() {
   return (

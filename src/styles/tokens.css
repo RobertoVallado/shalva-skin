@@ -1,0 +1,43 @@
+:root {
+  /* Palette (RGB channels allow alpha variants: rgb(var(--x-rgb) / .5)) */
+  --ivory-rgb: 251 248 244;
+  --cream-rgb: 246 241 234;
+  --sand-rgb: 233 221 207;
+  --blush-rgb: 231 207 196;
+  --clay-rgb: 201 162 145;
+  --sage-rgb: 167 178 157;
+  --cocoa-rgb: 61 48 42;
+  --white-rgb: 255 255 255;
+
+  --ivory: rgb(var(--ivory-rgb));
+  --cream: rgb(var(--cream-rgb));
+  --sand: rgb(var(--sand-rgb));
+  --blush: rgb(var(--blush-rgb));
+  --clay: rgb(var(--clay-rgb));
+  --sage: rgb(var(--sage-rgb));
+  --sage-light: #dfe4d7;
+  --sage-deep: #6f7d68;
+  --cocoa: rgb(var(--cocoa-rgb));
+  --cocoa-deep: #2a201c;
+  --white: rgb(var(--white-rgb));
+  --error: #a14b3c;
+
+  --text-muted: #6b5a51;
+  --line: rgb(var(--cocoa-rgb) / 0.14);
+
+  /* Type */
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: "Karla", system-ui, sans-serif;
+  --tracking: 0.16em;
+
+  /* Shape & depth */
+  --radius-sm: 10px;
+  --radius: 18px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --shadow: 0 18px 40px -24px rgb(var(--cocoa-rgb) / 0.35);
+
+  /* Layout */
+  --header-h: 76px;
+  --container: 1160px;
+}

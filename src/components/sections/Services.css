@@ -1,0 +1,38 @@
+.services { background: var(--cream); }
+
+.service-card { background: var(--ivory); overflow: hidden; display: flex; flex-direction: column; }
+.service-media {
+  position: relative;
+  height: 170px;
+  background: linear-gradient(135deg, var(--tone-from), var(--tone-to));
+}
+.service-media::after {
+  content: "";
+  position: absolute;
+  right: -30px;
+  bottom: -40px;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(var(--white-rgb) / 0.7), transparent 70%);
+}
+.tone-sand { --tone-from: var(--cream); --tone-to: var(--sand); }
+.tone-blush { --tone-from: var(--ivory); --tone-to: var(--blush); }
+.tone-sage { --tone-from: var(--sage-light); --tone-to: var(--sage); }
+.tone-clay { --tone-from: var(--blush); --tone-to: var(--clay); }
+
+.service-tag {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  background: rgb(var(--ivory-rgb) / 0.9);
+  border-radius: var(--radius-pill);
+  padding: 0.3rem 0.8rem;
+  font-size: 0.72rem;
+}
+.service-num { position: absolute; bottom: 0.6rem; left: 1.1rem; font-size: 2.6rem; color: rgb(var(--cocoa-rgb) / 0.35); }
+.service-body { padding: 1.6rem 1.6rem 1.4rem; display: flex; flex-direction: column; flex: 1; }
+.service-body p { font-size: 0.97rem; flex: 1; }
+.service-foot { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--line); padding-top: 1rem; }
+.duration { font-size: 0.9rem; color: var(--sage-deep); }
+.fine-print { margin-top: 2.2rem; font-size: 0.9rem; font-style: italic; text-align: center; }

@@ -1,0 +1,77 @@
+.promo-strip {
+  background: var(--sage-deep);
+  color: var(--ivory);
+  font-size: 0.85rem;
+  padding: 0.55rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem 1.2rem;
+}
+.promo-strip a { text-decoration: underline; text-underline-offset: 3px; }
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgb(var(--ivory-rgb) / 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+.site-header.scrolled { border-color: var(--line); box-shadow: 0 6px 24px -18px rgb(var(--cocoa-rgb) / 0.4); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); }
+
+.main-nav { display: flex; align-items: center; gap: 1.8rem; font-size: 0.95rem; }
+.main-nav > a:not(.btn) { position: relative; }
+.main-nav > a:not(.btn)::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  height: 1px;
+  width: 0;
+  background: var(--clay);
+  transition: width 0.25s;
+}
+.main-nav > a:not(.btn):hover::after { width: 100%; }
+
+.lang-switch { display: inline-flex; border: 1px solid var(--line); border-radius: var(--radius-pill); padding: 3px; }
+.lang-switch button {
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  padding: 0.3rem 0.65rem;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  color: var(--text-muted);
+}
+.lang-switch button[aria-pressed="true"] { background: var(--sand); color: var(--cocoa); font-weight: 600; }
+
+.hamburger { display: none; background: none; border: 0; padding: 8px; cursor: pointer; }
+.hamburger span { display: block; width: 24px; height: 1.5px; background: var(--cocoa); margin: 5px 0; transition: transform 0.3s, opacity 0.3s; }
+.hamburger[aria-expanded="true"] span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+.hamburger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.hamburger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+@media (max-width: 980px) {
+  .hamburger { display: block; }
+  .main-nav {
+    position: absolute;
+    top: var(--header-h);
+    inset-inline: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.2rem;
+    padding: 1.5rem 1.5rem 2rem;
+    background: var(--ivory);
+    border-bottom: 1px solid var(--line);
+    transform: translateY(-8px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s, transform 0.25s, visibility 0s 0.25s;
+  }
+  .main-nav[data-open="true"] { opacity: 1; transform: none; visibility: visible; transition-delay: 0s; }
+}

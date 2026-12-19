@@ -1,0 +1,57 @@
+.hero {
+  background:
+    radial-gradient(60% 70% at 85% 30%, rgb(var(--blush-rgb) / 0.6), transparent 70%),
+    radial-gradient(50% 60% at 10% 90%, rgb(var(--sage-rgb) / 0.25), transparent 70%),
+    var(--cream);
+  padding: clamp(3.5rem, 8vw, 6.5rem) 0 clamp(4rem, 8vw, 7rem);
+  overflow: hidden;
+}
+.hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 3rem; align-items: center; }
+.hero-copy { animation: rise 0.9s ease-out both; }
+.hero-visual { position: relative; display: flex; justify-content: center; }
+
+.arch {
+  position: relative;
+  width: min(380px, 80vw);
+  aspect-ratio: 3 / 4;
+  border-radius: var(--radius-pill) var(--radius-pill) var(--radius-lg) var(--radius-lg);
+  background: linear-gradient(170deg, var(--blush) 0%, var(--sand) 55%, var(--clay) 130%);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.arch-glow {
+  position: absolute;
+  inset: 18% 15% auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(var(--white-rgb) / 0.85), transparent 70%);
+  animation: breathe 7s ease-in-out infinite;
+}
+.arch-leaf { position: absolute; bottom: -4%; left: 50%; width: 62%; transform: translateX(-50%); color: var(--sage-deep); opacity: 0.75; }
+.hero-badge {
+  position: absolute;
+  bottom: 8%;
+  left: -2%;
+  background: var(--ivory);
+  padding: 0.8rem 1.2rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  box-shadow: var(--shadow);
+}
+
+@keyframes breathe {
+  0%, 100% { transform: scale(0.92); opacity: 0.75; }
+  50% { transform: scale(1.06); opacity: 1; }
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (max-width: 760px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-visual { order: -1; }
+  .arch { width: min(280px, 70vw); }
+}

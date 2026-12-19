@@ -20,9 +20,26 @@ npm run build
 npm run deploy   # builds, then publishes dist/ to the gh-pages branch
 ```
 
-## Content
+## Structure
 
-- Text for both languages: `src/config/locales/{es,en}/translation.json`
+```
+src/
+  config/      site.ts (business details, links), sections.ts (anchors + nav order)
+  data/        language-neutral content: services, intents, hours
+  i18n/        i18next setup, typed keys, locales/{es,en}.json
+  hooks/       useScrolled, useWhatsAppHref
+  components/
+    layout/    Header, Footer, NavLinks, PromoStrip, LanguageSwitcher
+    sections/  Hero, Intent, Services, Process, About, GiftCard, Visit
+    ui/        Section, SectionHeading, Logo, Anchor, WhatsAppLink, Leaf
+    forms/     ContactForm, Field
+  styles/      tokens, base, layout, shared ui classes (component CSS is colocated)
+```
+
+## Editing content
+
+- Copy for both languages: `src/i18n/locales/{es,en}.json`. Keys are type-checked, and both files must have the same keys.
+- Add or reorder a treatment: add an entry to `src/data/services.ts` and add `services.items.<id>` to both locales.
 - Business details (WhatsApp, email, Instagram, Formspree id): `src/config/site.ts`
 
 ## Deploy
