@@ -11,12 +11,18 @@ const ssrDir = join(root, "dist-ssr");
 
 const { render, PAGES, pageUrl } = await import(pathToFileURL(join(ssrDir, "entry-server.js")).href);
 const template = await readFile(join(dist, "index.html"), "utf8");
+const manifest = JSON.parse(await readFile(join(dist, ".vite", "manifest.json"), "utf8"));
+// Preload the page's own locale chunk so hydration does not wait on a second round trip.
+const localePreload = (lng) => {
+  const chunk = manifest[`src/i18n/locales/${lng}.json`];
+  return chunk ? `\n    <link rel="modulepreload" href="/${chunk.file}" />` : "";
+};
 
 for (const { lng, path } of PAGES) {
   const { html, head, htmlLang } = await render(lng);
   const page = template
     .replace("<!--app-lang-->", htmlLang)
-    .replace("<!--app-head-->", head)
+    .replace("<!--app-head-->", head + localePreload(lng))
     .replace("<!--app-html-->", html);
   const outDir = join(dist, path);
   await mkdir(outDir, { recursive: true });
@@ -44,3 +50,4 @@ await writeFile(
 console.log("wrote sitemap.xml");
 
 await rm(ssrDir, { recursive: true, force: true });
+await rm(join(dist, ".vite"), { recursive: true, force: true });

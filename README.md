@@ -27,7 +27,7 @@ npm run deploy   # builds, then publishes dist/ to the gh-pages branch
 src/
   config/      settings.json (editable business values), site.ts (reads settings, builds links), sections.ts (anchors + nav), pages.ts (one page per language)
   data/        language-neutral content: treatment ids, opening hours, photos
-  i18n/        i18next setup, language URLs, typed keys, locales/{es,en}.json
+  i18n/        i18next setup, language URLs, typed keys, locales/{es,en}.json (each loaded as its own chunk)
   seo/         head.ts: per-language meta, hreflang, Open Graph, geo tags, schema.org HealthAndBeautyBusiness
   entry-server.tsx  render used by scripts/prerender.mjs
   hooks/       useScrolled
@@ -77,7 +77,7 @@ Fonts (Cormorant Garamond, Karla) are self-hosted in `src/assets/fonts/` and pre
 
 ## Brand assets
 
-`src/assets/brand/` holds the logo as vector SVG, traced from the official 1080px logo artwork: `emblem.svg` and `wordmark.svg` (sage `#929E86`, gold `#b8a06e`, copper `#C19978`), plus `-light` versions for dark backgrounds. The favicon and touch icon in `public/` are rendered from the emblem. If the designer can supply the original vector files, drop them in with the same names.
+`src/assets/brand/` holds the logo as vector SVG, traced from the official 1080px logo artwork and compressed (coordinates on the 1080px grid, paths merged by color): `emblem.svg` and `wordmark.svg` (sage `#929E86`, gold `#b8a06e`, copper `#C19978`), plus `-light` versions for dark backgrounds. The favicon and touch icon in `public/` are rendered from the emblem. If the designer can supply the original vector files, drop them in with the same names.
 
 ## Brand palette
 

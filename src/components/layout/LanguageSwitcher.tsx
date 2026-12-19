@@ -1,6 +1,6 @@
 import type { MouseEvent } from "react";
 import { useTranslation } from "react-i18next";
-import { DEFAULT_LANGUAGE, LANGUAGE_META, LANGUAGES, type Language } from "../../i18n";
+import { DEFAULT_LANGUAGE, LANGUAGE_META, LANGUAGES, switchLanguage, type Language } from "../../i18n";
 
 /**
  * Real links to each language URL (so crawlers find both), but a normal click switches
@@ -15,7 +15,7 @@ export default function LanguageSwitcher() {
     e.preventDefault();
     if (lng === current) return;
     window.history.pushState(null, "", LANGUAGE_META[lng].path + window.location.hash);
-    i18n.changeLanguage(lng);
+    switchLanguage(lng);
   };
 
   return (
