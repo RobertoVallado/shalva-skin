@@ -70,10 +70,10 @@ export default function ContactBubble() {
     };
   }, []);
 
-  // Collapse the label a few seconds after the button first shows up.
+  // Collapse the label 3 seconds after the button first shows up.
   useEffect(() => {
     if (hidden || !extended) return;
-    const timer = window.setTimeout(() => setExtended(false), 4000);
+    const timer = window.setTimeout(() => setExtended(false), 3000);
     return () => window.clearTimeout(timer);
   }, [hidden, extended]);
 
