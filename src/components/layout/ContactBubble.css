@@ -1,26 +1,50 @@
-.contact-bubble[data-hidden="true"] { opacity: 0; visibility: hidden; transform: translateY(12px); }
 .contact-bubble {
-  transition: opacity 0.25s, transform 0.25s, visibility 0s;
   position: fixed;
   right: 1.5rem;
   bottom: calc(1.5rem + env(safe-area-inset-bottom, 0px));
   z-index: 60;
+  transition: opacity 0.25s ease-out, transform 0.25s ease-out, visibility 0s;
+}
+/* Leaves with a short drop and fade; visibility also takes it out of the tab order. */
+.contact-bubble[data-hidden="true"] {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(16px) scale(0.9);
+  transition: opacity 0.2s ease-in, transform 0.2s ease-in, visibility 0s 0.2s;
 }
 
 .bubble-toggle {
-  width: 56px;
+  min-width: 56px;
   height: 56px;
+  padding: 0 16px;
   border: 0;
-  border-radius: 50%;
+  border-radius: 999px;
   background: var(--olive-strong);
   color: var(--cream);
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
   box-shadow: 0 12px 28px -10px rgb(var(--olive-strong-rgb) / 0.55);
-  transition: background 0.25s, color 0.25s, transform 0.25s;
+  transition: background 0.25s, color 0.25s, transform 0.25s, padding 0.35s ease;
 }
 .bubble-toggle:hover { background: var(--olive-deep); transform: translateY(-2px); }
+.bubble-toggle svg { flex-shrink: 0; }
+
+/* Label shown while extended; it slides shut into the round icon button. */
+.bubble-label {
+  max-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0;
+  transition: max-width 0.35s ease, opacity 0.2s ease, margin 0.35s ease;
+}
+.contact-bubble[data-extended="true"] .bubble-toggle { padding: 0 22px 0 18px; }
+.contact-bubble[data-extended="true"] .bubble-label { max-width: 14rem; opacity: 1; margin-left: 0.6rem; }
 .contact-bubble[data-over-footer="true"] .bubble-toggle { background: var(--cream); color: var(--olive-strong); }
 .contact-bubble[data-over-footer="true"] .bubble-toggle:hover { background: var(--tint); }
 .contact-bubble[data-over-footer="true"] .bubble-toggle:focus-visible { outline-color: var(--cream); }

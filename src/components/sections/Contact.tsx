@@ -14,7 +14,9 @@ export default function Contact() {
     <Section anchor="contact" className="contact" innerClassName="split align-start">
       <div>
         <SectionHeading title={t("contact.title")} subtitle={t("contact.subtitle")} className="flush" />
-        <WhatsAppLink className="btn btn-primary">{t("common.whatsapp")}</WhatsAppLink>
+        <WhatsAppLink className="btn btn-primary" data-cta>
+          {t("common.whatsapp")}
+        </WhatsAppLink>
         <dl className="contact-details">
           <div>
             <dt className="label">{t("contact.whatsappLabel")}</dt>
@@ -42,7 +44,10 @@ export default function Contact() {
           </div>
         </dl>
       </div>
-      <ContactForm />
+      {/* Stable wrapper: the form swaps to a thank-you card after sending. */}
+      <div data-cta>
+        <ContactForm />
+      </div>
     </Section>
   );
 }

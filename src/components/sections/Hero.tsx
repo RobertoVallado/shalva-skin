@@ -17,7 +17,7 @@ export default function Hero() {
             {t("hero.titleB")} <em>{t("hero.titleAccent")}</em>
           </h1>
           <p className="lead">{t("hero.subtitle")}</p>
-          <div className="btn-row">
+          <div className="btn-row" data-cta>
             <WhatsAppLink className="btn btn-primary">{t("common.whatsapp")}</WhatsAppLink>
             <a className="btn btn-ghost" href={sectionHref("contact")}>
               {t("form.title")}
