@@ -41,7 +41,7 @@ src/
 
 ## SEO
 
-Targets searches for Mérida, Yucatán. `npm run build` writes `dist/index.html` (es-MX) and `dist/en/index.html` (en). Each has its own title, description, canonical URL, hreflang alternates, Open Graph and Twitter tags (share image `public/og.jpg`, 1200x630), geo tags and schema.org `HealthAndBeautyBusiness` structured data, all generated from `src/config/settings.json`, `src/data/*` and the locales. The build also writes `sitemap.xml` and a `robots.txt` that points to it.
+Targets searches for Mérida, Yucatán. `npm run build` writes `dist/index.html` (es-MX) and `dist/en/index.html` (en). Each has its own title, description, canonical URL, hreflang alternates, Open Graph and Twitter tags (link-preview cards `public/og-es.png` and `public/og-en.png`, 1200x630: logo, service and city, treatments and WhatsApp. They are rendered from the settings and locales by `npm run og`, which needs Google Chrome; rerun it after changing the phone, treatments or copy), geo tags and schema.org `HealthAndBeautyBusiness` structured data, all generated from `src/config/settings.json`, `src/data/*` and the locales. The build also writes `sitemap.xml` and a `robots.txt` that points to it.
 
 Shalva is a home-service (service-area) business, so the structured data lists the area served (Mérida, Yucatán) instead of a street address. Then submit the sitemap in Google Search Console and create a Google Business Profile with the same name, address and phone.
 

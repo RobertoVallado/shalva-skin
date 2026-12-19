@@ -10,8 +10,8 @@ import sansFont from "../assets/fonts/karla-latin.woff2";
 const escapeAttr = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-/** Social share image (1200x630, public/og.jpg). */
-export const OG_IMAGE = { path: "/og.jpg", width: 1200, height: 630 };
+/** Link-preview card per language, rendered by scripts/og-image.mjs (npm run og). */
+export const OG_IMAGE = { path: (lng: Language) => `/og-${lng}.png`, width: 1200, height: 630 };
 
 // Wikipedia reference for the main city, so search engines resolve "Mérida" unambiguously.
 const CITY_REFS: Record<string, string> = {
@@ -30,7 +30,7 @@ export function structuredData(lng: Language) {
     "@id": `${SITE.url}/#business`,
     name: SITE.name,
     url: pageUrl(lng),
-    image: `${SITE.url}${OG_IMAGE.path}`,
+    image: `${SITE.url}${OG_IMAGE.path(lng)}`,
     logo: `${SITE.url}/apple-touch-icon.png`,
     description: t("meta.description"),
     telephone: SITE.phone,
@@ -78,7 +78,7 @@ export function buildHead(lng: Language) {
   const description = escapeAttr(t("meta.description"));
   const ogDescription = escapeAttr(t("meta.ogDescription"));
   const url = pageUrl(lng);
-  const ogImage = `${SITE.url}${OG_IMAGE.path}`;
+  const ogImage = `${SITE.url}${OG_IMAGE.path(lng)}`;
   const ogImageAlt = escapeAttr(t("meta.ogImageAlt"));
 
   const alternates = LANGUAGES.map(
