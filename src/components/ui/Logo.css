@@ -1,5 +1,3 @@
-.logo { display: inline-flex; flex-direction: column; line-height: 1; }
-.logo-mark { font-family: var(--serif); font-size: 1.9rem; font-style: italic; font-weight: 500; }
-.logo-sub { font-size: 0.62rem; letter-spacing: 0.38em; margin-top: 4px; color: var(--text-muted); }
-.logo-light .logo-mark { color: var(--ivory); }
-.logo-light .logo-sub { color: var(--sand); }
+.logo { display: inline-flex; align-items: center; gap: 0.7rem; }
+.logo-emblem { width: 52px; height: auto; }
+.logo-wordmark { width: 128px; height: auto; }

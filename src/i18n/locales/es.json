@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "Shalva Skin Studio",
-    "description": "Estudio de cuidado facial en Mérida, Yucatán. Faciales personalizados, peelings, tratamiento para acné, cejas y pestañas. Escríbenos y agenda tu cita.",
-    "ogDescription": "Faciales personalizados y cuidado de la piel en Mérida, Yucatán."
+    "description": "Tratamientos faciales a domicilio en Mérida, Yucatán: limpieza profunda, alta frecuencia, Hi-fu y masaje de pies. Agenda tu cita por WhatsApp.",
+    "ogDescription": "Tratamientos faciales a domicilio en Mérida, Yucatán."
   },
   "common": {
-    "book": "Agendar cita",
-    "whatsapp": "Escríbenos por WhatsApp"
+    "book": "Agenda tu cita",
+    "whatsapp": "Agenda tu cita por WhatsApp"
   },
   "sections": {
     "services": "Tratamientos",
@@ -15,7 +15,7 @@
     "contact": "Contacto"
   },
   "whatsapp": {
-    "message": "Hola Shalva, me gustaría más información para agendar una cita."
+    "message": "Hola Shalva, me gustaría agendar una cita y consultar la disponibilidad en mi zona."
   },
   "header": {
     "openMenu": "Abrir menú",
@@ -23,62 +23,56 @@
     "language": "Idioma"
   },
   "hero": {
-    "eyebrow": "Cuidado facial en Mérida, Yucatán",
+    "eyebrow": "Faciales a domicilio · Mérida, Yucatán",
     "titleA": "Tu piel cambia.",
     "titleB": "Tu cuidado",
     "titleAccent": "también.",
-    "subtitle": "Faciales personalizados en un espacio pensado para que bajes el ritmo."
+    "subtitle": "Llevamos confort y el cuidado de tu piel hasta tu hogar, en Mérida y alrededores."
   },
   "services": {
-    "subtitle": "Cada tratamiento se adapta a tu piel. Pregúntanos cuál es el ideal para ti.",
+    "subtitle": "Tratamientos faciales y de relajación en la comodidad de tu casa.",
     "items": {
-      "consultation": {
-        "name": "Cita de diagnóstico",
-        "text": "Analizamos tu piel y creamos un plan a tu medida."
+      "deepCleanse": {
+        "name": "Limpieza profunda",
+        "text": "Limpia y renueva tu piel."
       },
-      "signature": {
-        "name": "Facial Shalva",
-        "text": "Nuestro ritual completo: limpieza, extracción, masaje y mascarilla."
+      "highFrequency": {
+        "name": "Limpieza + alta frecuencia",
+        "text": "Purifica y revitaliza tu piel."
       },
-      "glow": {
-        "name": "Facial express glow",
-        "text": "Hidratación y luminosidad en poco tiempo."
+      "hifu": {
+        "name": "Limpieza + Hi-fu",
+        "text": "Ayuda a reafirmar y revitalizar."
       },
-      "peel": {
-        "name": "Peeling y renovación",
-        "text": "Unifica el tono y mejora la textura de tu piel."
-      },
-      "acne": {
-        "name": "Tratamiento para acné",
-        "text": "Reduce brotes y calma la piel sin agredirla."
-      },
-      "addons": {
-        "name": "Cejas, pestañas y dermaplaning",
-        "text": "Lifting, tinte y diseño, solos o con tu facial."
+      "footMassage": {
+        "name": "Masaje de pies",
+        "text": "Alivia el cansancio y relaja."
       }
     }
   },
   "about": {
     "title": "Shalva significa serenidad",
-    "text": "Creemos que una piel sana empieza con calma. En nuestro estudio en Mérida primero te escuchamos, elegimos técnicas y productos para tu piel y te acompañamos entre cada visita, sin prisas y sin promesas exageradas.",
+    "text": "Creemos que una piel sana empieza con calma. Por eso llevamos nuestros tratamientos hasta tu hogar en Mérida: te escuchamos, elegimos lo mejor para tu piel y cuidamos cada detalle, sin prisas y sin promesas exageradas.",
     "signature": "El equipo de Shalva"
   },
   "photos": {
-    "hero": "Facial con mascarilla en un estudio de cuidado de la piel en Mérida, Yucatán",
+    "hero": "Tratamiento facial con mascarilla a domicilio en Mérida, Yucatán",
     "about": "Cepillo facial de madera, jabón, vela y flores blancas sobre mármol"
   },
   "contact": {
     "title": "Hablemos",
-    "subtitle": "Escríbenos por WhatsApp o déjanos un mensaje y te respondemos pronto.",
-    "locationLabel": "Ubicación",
-    "location": "Mérida, Yucatán. Atención únicamente con cita.",
-    "hoursLabel": "Horario",
+    "subtitle": "Consulta la disponibilidad del servicio en tu zona y agenda tu cita.",
+    "whatsappLabel": "WhatsApp",
+    "coverageLabel": "Cobertura",
+    "coverage": "A domicilio en Mérida y alrededores.",
+    "coverageNote": "La cobertura y el costo pueden variar según tu ubicación.",
+    "hoursLabel": "Horarios de atención",
     "days": {
-      "tueFri": "Martes a viernes",
-      "sat": "Sábado",
-      "sunMon": "Domingo y lunes"
+      "monWedFri": "Lunes, miércoles y viernes",
+      "sat": "Sábados",
+      "sun": "Domingos"
     },
-    "closed": "cerrado"
+    "timeRange": "{{opens}} a {{closes}}"
   },
   "form": {
     "title": "Envíanos un mensaje",
@@ -99,18 +93,17 @@
     "close": "Cerrar opciones de contacto",
     "title": "¿Dudas antes de agendar?",
     "subtitle": "Te respondemos personalmente.",
-    "whatsappHint": "La forma más rápida",
     "email": "Correo",
     "formHint": "Si prefieres escribirlo con calma"
   },
   "footer": {
-    "tagline": "Piel serena, tú en calma.",
-    "location": "Mérida, Yucatán, México",
+    "tagline": "Llevamos confort hasta tu hogar.",
+    "location": "Faciales a domicilio en Mérida, Yucatán",
     "rights": "Todos los derechos reservados."
   },
   "full": {
     "promo": {
-      "text": "Regala serenidad: tarjetas de regalo disponibles en el estudio.",
+      "text": "Regala serenidad: pregunta por nuestras tarjetas de regalo.",
       "cta": "Pedir una tarjeta"
     },
     "heroBadge": "Shalva · שלווה · serenidad",
@@ -120,28 +113,26 @@
       "items": {
         "relax": {
           "title": "Quiero relajarme",
-          "text": "Rituales lentos, aromas suaves y manos que sueltan la tensión.",
-          "link": "Ver rituales"
+          "text": "Un masaje de pies o un facial sin prisas, en la calma de tu casa.",
+          "link": "Ver tratamientos"
         },
         "skin": {
           "title": "Quiero mejorar mi piel",
-          "text": "Manchas, textura, acné o sensibilidad: tratamientos con objetivo claro.",
+          "text": "Limpieza profunda, alta frecuencia o Hi-fu, según lo que tu piel necesita.",
           "link": "Ver tratamientos"
         },
         "first": {
-          "title": "Es mi primera visita",
-          "text": "Empieza con un diagnóstico y descubre lo que tu piel realmente necesita.",
-          "link": "Agendar diagnóstico"
+          "title": "Es mi primera vez",
+          "text": "Escríbenos y te ayudamos a elegir el tratamiento ideal para ti.",
+          "link": "Escríbenos"
         }
       }
     },
     "serviceTags": {
-      "consultation": "Primera visita",
-      "signature": "Firma",
-      "glow": "Luminosidad",
-      "peel": "Manchas y textura",
-      "acne": "Piel equilibrada",
-      "addons": "Complementos"
+      "deepCleanse": "Esencial",
+      "highFrequency": "Purificante",
+      "hifu": "Reafirmante",
+      "footMassage": "Relajación"
     },
     "process": {
       "title": "Un cuidado que te acompaña",
@@ -152,15 +143,15 @@
         },
         {
           "title": "Personalizamos",
-          "text": "Elegimos técnicas y productos según lo que tu piel necesita hoy."
+          "text": "Elegimos el tratamiento según lo que tu piel necesita hoy."
         },
         {
           "title": "Tratamos",
-          "text": "Un ritual consciente, sin prisas, en un espacio tranquilo."
+          "text": "Un ritual consciente, sin prisas, en la comodidad de tu hogar."
         },
         {
           "title": "Acompañamos",
-          "text": "Seguimiento y recomendaciones para casa entre cada visita."
+          "text": "Recomendaciones para cuidar tu piel entre cada visita."
         }
       ]
     },

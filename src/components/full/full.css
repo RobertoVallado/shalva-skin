@@ -39,7 +39,7 @@
 
 .service-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.9rem; }
 .service-tag { font-size: 0.7rem; color: var(--sage-deep); }
-.service-duration { font-size: 0.85rem; color: var(--text-muted); }
+.service-price { font-family: var(--serif); font-size: 1.15rem; color: var(--cocoa); }
 
 .process-list {
   list-style: none;

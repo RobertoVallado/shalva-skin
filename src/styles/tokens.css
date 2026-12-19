@@ -17,6 +17,7 @@
   --sage: rgb(var(--sage-rgb));
   --sage-light: #dfe4d7;
   --sage-deep: #6f7d68;
+  --copper: #c19972; /* logo rule and dot */
   --cocoa: rgb(var(--cocoa-rgb));
   --cocoa-deep: #2a201c;
   --white: rgb(var(--white-rgb));

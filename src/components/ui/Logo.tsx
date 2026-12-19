@@ -1,14 +1,25 @@
 import { SITE } from "../../config/site";
 import { sectionHref } from "../../config/sections";
+import emblem from "../../assets/brand/emblem.svg";
+import emblemLight from "../../assets/brand/emblem-light.svg";
+import wordmark from "../../assets/brand/wordmark.svg";
+import wordmarkLight from "../../assets/brand/wordmark-light.svg";
 import "./Logo.css";
 
-type Props = { variant?: "dark" | "light"; onClick?: () => void };
+// Traced from the official logo (vector, sage + gold). Intrinsic sizes from each viewBox.
+const ART = {
+  dark: { emblem, wordmark },
+  light: { emblem: emblemLight, wordmark: wordmarkLight },
+};
+
+type Props = { variant?: keyof typeof ART; onClick?: () => void };
 
 export default function Logo({ variant = "dark", onClick }: Props) {
+  const art = ART[variant];
   return (
-    <a href={sectionHref("home")} className={`logo logo-${variant}`} onClick={onClick} aria-label={SITE.name}>
-      <span className="logo-mark">{SITE.brand.mark}</span>
-      <span className="logo-sub label">{SITE.brand.sub}</span>
+    <a href={sectionHref("home")} className="logo" onClick={onClick} aria-label={SITE.name}>
+      <img className="logo-emblem" src={art.emblem} width={1116} height={1080} alt="" />
+      <img className="logo-wordmark" src={art.wordmark} width={2040} height={720} alt="" />
     </a>
   );
 }

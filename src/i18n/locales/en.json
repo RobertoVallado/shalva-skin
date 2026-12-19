@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "Shalva Skin Studio",
-    "description": "Skin care studio in Mérida, Yucatán. Personalized facials, peels, acne treatment, brows and lashes. Message us to book your appointment.",
-    "ogDescription": "Personalized facials and skin care in Mérida, Yucatán."
+    "description": "At-home facial treatments in Mérida, Yucatán: deep cleanse, high frequency, Hi-fu and foot massage. Book on WhatsApp.",
+    "ogDescription": "At-home facial treatments in Mérida, Yucatán."
   },
   "common": {
     "book": "Book now",
-    "whatsapp": "Message us on WhatsApp"
+    "whatsapp": "Book on WhatsApp"
   },
   "sections": {
     "services": "Treatments",
@@ -15,7 +15,7 @@
     "contact": "Contact"
   },
   "whatsapp": {
-    "message": "Hi Shalva, I'd like more information to book an appointment."
+    "message": "Hi Shalva, I'd like to book an appointment and check availability in my area."
   },
   "header": {
     "openMenu": "Open menu",
@@ -23,62 +23,56 @@
     "language": "Language"
   },
   "hero": {
-    "eyebrow": "Skin care in Mérida, Yucatán",
+    "eyebrow": "At-home facials · Mérida, Yucatán",
     "titleA": "Your skin changes.",
     "titleB": "Your care",
     "titleAccent": "should too.",
-    "subtitle": "Personalized facials in a space made for slowing down."
+    "subtitle": "We bring comfort and skin care to your home, in Mérida and surrounding areas."
   },
   "services": {
-    "subtitle": "Every treatment is tailored to your skin. Ask us which one is right for you.",
+    "subtitle": "Facial and relaxation treatments in the comfort of your home.",
     "items": {
-      "consultation": {
-        "name": "Skin consultation",
-        "text": "We analyze your skin and build a plan just for you."
+      "deepCleanse": {
+        "name": "Deep cleanse",
+        "text": "Cleanses and renews your skin."
       },
-      "signature": {
-        "name": "Shalva signature facial",
-        "text": "Our complete ritual: cleanse, extractions, massage and mask."
+      "highFrequency": {
+        "name": "Cleanse + high frequency",
+        "text": "Purifies and revitalizes your skin."
       },
-      "glow": {
-        "name": "Express glow facial",
-        "text": "Hydration and radiance in little time."
+      "hifu": {
+        "name": "Cleanse + Hi-fu",
+        "text": "Helps firm and revitalize."
       },
-      "peel": {
-        "name": "Peel & renewal",
-        "text": "Evens out tone and refines skin texture."
-      },
-      "acne": {
-        "name": "Acne treatment",
-        "text": "Reduces breakouts and calms the skin gently."
-      },
-      "addons": {
-        "name": "Brows, lashes & dermaplaning",
-        "text": "Lift, tint and shaping, alone or with your facial."
+      "footMassage": {
+        "name": "Foot massage",
+        "text": "Relieves tiredness and relaxes."
       }
     }
   },
   "about": {
     "title": "Shalva means serenity",
-    "text": "We believe healthy skin starts with calm. At our studio in Mérida we listen first, choose techniques and products for your skin, and stay with you between visits, unhurried and with no exaggerated promises.",
+    "text": "We believe healthy skin starts with calm. That's why we bring our treatments to your home in Mérida: we listen, choose what's best for your skin and take care of every detail, unhurried and with no exaggerated promises.",
     "signature": "The Shalva team"
   },
   "photos": {
-    "hero": "Facial mask treatment at a skin care studio in Mérida, Yucatán",
+    "hero": "At-home facial mask treatment in Mérida, Yucatán",
     "about": "Wooden face brush, soap, candle and white flowers on marble"
   },
   "contact": {
     "title": "Let's talk",
-    "subtitle": "Message us on WhatsApp or leave us a note and we'll get back to you soon.",
-    "locationLabel": "Location",
-    "location": "Mérida, Yucatán. By appointment only.",
+    "subtitle": "Check service availability in your area and book your appointment.",
+    "whatsappLabel": "WhatsApp",
+    "coverageLabel": "Coverage",
+    "coverage": "At home in Mérida and surrounding areas.",
+    "coverageNote": "Coverage and cost may vary depending on your location.",
     "hoursLabel": "Hours",
     "days": {
-      "tueFri": "Tuesday to Friday",
-      "sat": "Saturday",
-      "sunMon": "Sunday and Monday"
+      "monWedFri": "Monday, Wednesday and Friday",
+      "sat": "Saturdays",
+      "sun": "Sundays"
     },
-    "closed": "closed"
+    "timeRange": "{{opens}} to {{closes}}"
   },
   "form": {
     "title": "Send us a message",
@@ -99,18 +93,17 @@
     "close": "Close contact options",
     "title": "Questions before booking?",
     "subtitle": "We answer every message personally.",
-    "whatsappHint": "The quickest way",
     "email": "Email",
     "formHint": "If you'd rather write it down"
   },
   "footer": {
-    "tagline": "Serene skin, a calmer you.",
-    "location": "Mérida, Yucatán, Mexico",
+    "tagline": "Bringing comfort to your home.",
+    "location": "At-home facials in Mérida, Yucatán",
     "rights": "All rights reserved."
   },
   "full": {
     "promo": {
-      "text": "Give the gift of calm: gift cards available at the studio.",
+      "text": "Give the gift of calm: ask about our gift cards.",
       "cta": "Request a gift card"
     },
     "heroBadge": "Shalva · שלווה · serenity",
@@ -120,28 +113,26 @@
       "items": {
         "relax": {
           "title": "I want to relax",
-          "text": "Slow rituals, soft scents and hands that melt the tension away.",
-          "link": "See rituals"
+          "text": "A foot massage or an unhurried facial, in the calm of your home.",
+          "link": "See treatments"
         },
         "skin": {
           "title": "I want better skin",
-          "text": "Dark spots, texture, breakouts or sensitivity: treatments with a clear goal.",
+          "text": "Deep cleanse, high frequency or Hi-fu, depending on what your skin needs.",
           "link": "See treatments"
         },
         "first": {
-          "title": "It's my first visit",
-          "text": "Start with a consultation and discover what your skin really needs.",
-          "link": "Book a consultation"
+          "title": "It's my first time",
+          "text": "Message us and we'll help you choose the right treatment.",
+          "link": "Message us"
         }
       }
     },
     "serviceTags": {
-      "consultation": "First visit",
-      "signature": "Signature",
-      "glow": "Radiance",
-      "peel": "Spots & texture",
-      "acne": "Balanced skin",
-      "addons": "Add-ons"
+      "deepCleanse": "Essential",
+      "highFrequency": "Purifying",
+      "hifu": "Firming",
+      "footMassage": "Relaxation"
     },
     "process": {
       "title": "Care that stays with you",
@@ -152,15 +143,15 @@
         },
         {
           "title": "We personalize",
-          "text": "We choose techniques and products for what your skin needs today."
+          "text": "We choose the treatment your skin needs today."
         },
         {
           "title": "We treat",
-          "text": "A mindful, unhurried ritual in a calm space."
+          "text": "A mindful, unhurried ritual in the comfort of your home."
         },
         {
           "title": "We follow up",
-          "text": "Home-care guidance and check-ins between every visit."
+          "text": "Guidance to care for your skin between visits."
         }
       ]
     },

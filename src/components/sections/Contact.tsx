@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
-import { HOURS } from "../../data/hours";
+import { SITE } from "../../config/site";
+import { HOURS, to12h } from "../../data/hours";
 import ContactForm from "../forms/ContactForm";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
@@ -16,15 +17,25 @@ export default function Contact() {
         <WhatsAppLink className="btn btn-primary">{t("common.whatsapp")}</WhatsAppLink>
         <dl className="contact-details">
           <div>
-            <dt className="label">{t("contact.locationLabel")}</dt>
-            <dd>{t("contact.location")}</dd>
+            <dt className="label">{t("contact.whatsappLabel")}</dt>
+            <dd>
+              <WhatsAppLink>{SITE.phoneDisplay}</WhatsAppLink>
+            </dd>
+          </div>
+          <div>
+            <dt className="label">{t("contact.coverageLabel")}</dt>
+            <dd>
+              {t("contact.coverage")}
+              <small className="block">{t("contact.coverageNote")}</small>
+            </dd>
           </div>
           <div>
             <dt className="label">{t("contact.hoursLabel")}</dt>
             <dd>
               {HOURS.map((h) => (
                 <span key={h.days} className="block">
-                  {t(`contact.days.${h.days}`)} · {"opens" in h ? `${h.opens} - ${h.closes}` : t("contact.closed")}
+                  {t(`contact.days.${h.days}`)} ·{" "}
+                  {t("contact.timeRange", { opens: to12h(h.opens), closes: to12h(h.closes) })}
                 </span>
               ))}
             </dd>

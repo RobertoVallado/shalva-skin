@@ -15,7 +15,7 @@
 .section-head.center { text-align: center; margin-inline: auto; }
 .section-head.center .rule { margin-inline: auto; }
 .section-head.flush { margin-bottom: 0; }
-.rule { display: block; width: 56px; height: 1px; background: var(--clay); margin: 0.4rem 0 1.4rem; }
+.rule { display: block; width: 56px; height: 1px; background: var(--copper); margin: 0.4rem 0 1.4rem; }
 .lead { font-size: 1.12rem; max-width: 34rem; }
 .section-head.center .lead { margin-inline: auto; }
 

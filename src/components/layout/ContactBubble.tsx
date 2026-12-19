@@ -57,7 +57,7 @@ export default function ContactBubble() {
         </div>
         <div className="bubble-options">
           <WhatsAppLink className="bubble-option" onClick={close}>
-            {option("chat", "WhatsApp", t("bubble.whatsappHint"))}
+            {option("chat", "WhatsApp", SITE.phoneDisplay)}
           </WhatsAppLink>
           <Anchor className="bubble-option" href={SITE.links.email} onClick={close}>
             {option("mail", t("bubble.email"), SITE.email)}

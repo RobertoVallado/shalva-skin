@@ -8,34 +8,30 @@ import { PHOTOS } from "../data/photos";
 const escapeAttr = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-/** schema.org LocalBusiness data for Google's local results. */
+/** schema.org data for Google's local results: a home-service (service-area) business. */
 export function structuredData(lng: Language) {
   const t = i18n.getFixedT(lng);
-  const { location } = SITE;
-  // Widen the literal "" placeholders so optional fields can be omitted until filled in.
-  const { streetAddress, postalCode }: { streetAddress: string; postalCode: string } = location;
+  const { area } = SITE;
 
   return {
     "@context": "https://schema.org",
-    "@type": "BeautySalon",
+    "@type": "HealthAndBeautyBusiness",
     "@id": `${SITE.url}/#business`,
     name: SITE.name,
     url: pageUrl(lng),
+    logo: `${SITE.url}/apple-touch-icon.png`,
     description: t("meta.description"),
     inLanguage: LANGUAGE_META[lng].htmlLang,
     email: SITE.email,
     telephone: SITE.phone,
     address: {
       "@type": "PostalAddress",
-      ...(streetAddress ? { streetAddress } : {}),
-      ...(postalCode ? { postalCode } : {}),
-      addressLocality: location.locality,
-      addressRegion: location.region,
-      addressCountry: location.country,
+      addressLocality: area.locality,
+      addressRegion: area.region,
+      addressCountry: area.country,
     },
-    geo: { "@type": "GeoCoordinates", latitude: location.geo.lat, longitude: location.geo.lng },
-    areaServed: { "@type": "City", name: `${location.locality}, ${location.region}` },
-    openingHoursSpecification: HOURS.filter((h) => "opens" in h).map((h) => ({
+    areaServed: { "@type": "City", name: `${area.locality}, ${area.region}` },
+    openingHoursSpecification: HOURS.map((h) => ({
       "@type": "OpeningHoursSpecification",
       dayOfWeek: h.dayOfWeek,
       opens: h.opens,
@@ -64,7 +60,7 @@ export function structuredData(lng: Language) {
 export function buildHead(lng: Language, variant: Variant) {
   const t = i18n.getFixedT(lng);
   const meta = LANGUAGE_META[lng];
-  const { location } = SITE;
+  const { area } = SITE;
   const title = escapeAttr(t("meta.title"));
   const description = escapeAttr(t("meta.description"));
   const ogDescription = escapeAttr(t("meta.ogDescription"));
@@ -77,7 +73,6 @@ export function buildHead(lng: Language, variant: Variant) {
   const ogAlternates = LANGUAGES.filter((l) => l !== lng).map(
     (l) => `<meta property="og:locale:alternate" content="${LANGUAGE_META[l].ogLocale}" />`
   );
-  const geo = `${location.geo.lat};${location.geo.lng}`;
 
   const hero = PHOTOS.hero;
   const heroSrcset = hero.sources.map((s) => `${s.src} ${s.width}w`).join(", ");
@@ -91,10 +86,8 @@ export function buildHead(lng: Language, variant: Variant) {
     ...(indexable
       ? [...alternates, `<link rel="alternate" hreflang="x-default" href="${pageUrl(DEFAULT_LANGUAGE)}" />`]
       : [`<meta name="robots" content="noindex, follow" />`]),
-    `<meta name="geo.region" content="${location.regionCode}" />`,
-    `<meta name="geo.placename" content="${location.locality}, ${location.region}" />`,
-    `<meta name="geo.position" content="${geo}" />`,
-    `<meta name="ICBM" content="${geo.replace(";", ", ")}" />`,
+    `<meta name="geo.region" content="${area.regionCode}" />`,
+    `<meta name="geo.placename" content="${area.locality}, ${area.region}" />`,
     `<meta property="og:type" content="website" />`,
     `<meta property="og:site_name" content="${SITE.name}" />`,
     `<meta property="og:title" content="${title}" />`,

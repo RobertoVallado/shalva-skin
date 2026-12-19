@@ -1,6 +1,6 @@
 # Shalva Skin Studio
 
-Website for **Shalva Skin Studio**, a skin care and facial studio: https://shalvaskinstudio.com
+Website for **Shalva Skin Studio**, at-home facial and relaxation treatments in Mérida, Yucatán: https://shalvaskinstudio.com
 
 Built from the [personal-hub react landing page](https://github.com/RobertoVallado/personal-hub_react-landing-page) stencil.
 
@@ -53,7 +53,7 @@ src/
 
 Targets searches for Mérida, Yucatán. `npm run build` writes `dist/index.html` (es-MX) and `dist/en/index.html` (en). Each has its own title, description, canonical URL, hreflang alternates, Open Graph tags, geo tags and schema.org `BeautySalon` structured data, all generated from `src/config/site.ts`, `src/data/*` and the locales. The build also writes `sitemap.xml`. `robots.txt` lives in `public/`.
 
-Before launch, fill in the street address, postal code, exact coordinates and phone in `src/config/site.ts`. Then submit the sitemap in Google Search Console and create a Google Business Profile with the same name, address and phone.
+Shalva is a home-service (service-area) business, so the structured data lists the area served (Mérida, Yucatán) instead of a street address. Then submit the sitemap in Google Search Console and create a Google Business Profile with the same name, address and phone.
 
 ## Editing content
 
@@ -67,6 +67,10 @@ Before launch, fill in the street address, postal code, exact coordinates and ph
 1. Run `npm run deploy`.
 2. In the repo settings, under Pages, set the source to the `gh-pages` branch.
 3. At the DNS provider, point `shalvaskinstudio.com` to GitHub Pages: A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, plus a `www` CNAME to `robertovallado.github.io`.
+
+## Brand assets
+
+`src/assets/brand/` holds the logo as vector SVG, traced from the official 1080px logo artwork: `emblem.svg` and `wordmark.svg` (sage `#8f9785`, gold `#b8a06e`, copper `#c19972`), plus `-light` versions for dark backgrounds. The favicon and touch icon in `public/` are rendered from the emblem. If the designer can supply the original vector files, drop them in with the same names.
 
 ## Photo credits
 

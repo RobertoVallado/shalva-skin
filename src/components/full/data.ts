@@ -10,11 +10,10 @@ export const INTENTS = [
   { id: "first", icon: "❀", target: "whatsapp" },
 ] as const satisfies readonly { id: string; icon: string; target: SectionKey | "whatsapp" }[];
 
-export const SERVICE_DURATIONS: Record<ServiceId, string> = {
-  consultation: "30 min",
-  signature: "90 min",
-  glow: "45 min",
-  peel: "60 min",
-  acne: "75 min",
-  addons: "30-60 min",
+/** Prices in MXN, from the official treatment menu. Shown only in the full version. */
+export const SERVICE_PRICES: Record<ServiceId, number> = {
+  deepCleanse: 300,
+  highFrequency: 400,
+  hifu: 400,
+  footMassage: 200,
 };
