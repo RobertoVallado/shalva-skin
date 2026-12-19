@@ -35,7 +35,7 @@ Both share the same sections and design. The full version adds extras (promo str
 ```
 src/
   config/      site.ts (business details, links), sections.ts (anchors + nav), pages.ts (languages x versions)
-  data/        language-neutral content: treatment ids, opening hours
+  data/        language-neutral content: treatment ids, opening hours, photos
   i18n/        i18next setup, language URLs, typed keys, locales/{es,en}.json
   seo/         head.ts: per-language meta, hreflang, Open Graph, geo tags, schema.org BeautySalon
   entry-server.tsx  render used by scripts/prerender.mjs
@@ -44,7 +44,7 @@ src/
     layout/    Header, Footer, NavLinks, LanguageSwitcher, ContactBubble (floating contact button)
     sections/  Hero, Services, About, Contact
     full/      extras for the presentation version only
-    ui/        Section, SectionHeading, Logo, Anchor, WhatsAppLink, Icon, Leaf
+    ui/        Section, SectionHeading, Logo, Anchor, WhatsAppLink, Icon, Photo
     forms/     ContactForm, Field
   styles/      tokens, base, layout, shared ui classes (component CSS is colocated)
 ```
@@ -67,3 +67,14 @@ Before launch, fill in the street address, postal code, exact coordinates and ph
 1. Run `npm run deploy`.
 2. In the repo settings, under Pages, set the source to the `gh-pages` branch.
 3. At the DNS provider, point `shalvaskinstudio.com` to GitHub Pages: A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, plus a `www` CNAME to `robertovallado.github.io`.
+
+## Photo credits
+
+Stock photos, free for commercial use. Attribution isn't required, but they're listed here so their source and license stay on record. Replace them with the studio's own photos when available.
+
+| File | Source | Photographer | License |
+|---|---|---|---|
+| `src/assets/photos/hero-facial-*.webp` (cropped) | https://unsplash.com/photos/RbIcMsh0NSk | kimia kazemi | [Unsplash License](https://unsplash.com/license) |
+| `src/assets/photos/about-spa-essentials-*.webp` (cropped) | https://www.pexels.com/photo/shower-bath-essentials-for-daily-routine-6690828/ | Tara Winstead | [Pexels License](https://www.pexels.com/license/) |
+
+To add or swap a photo: export WebP at 480 and 800 px wide (quality ~72), place them in `src/assets/photos/`, register them in `src/data/photos.ts`, and add `photos.<id>` alt text to both locales.

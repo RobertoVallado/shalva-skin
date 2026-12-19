@@ -2,7 +2,7 @@ import { useTranslation } from "react-i18next";
 import { SECTION_IDS, sectionHref } from "../../config/sections";
 import { useVariant } from "../../hooks/useVariant";
 import HeroBadge from "../full/HeroBadge";
-import Leaf from "../ui/Leaf";
+import Photo from "../ui/Photo";
 import WhatsAppLink from "../ui/WhatsAppLink";
 import "./Hero.css";
 
@@ -27,10 +27,9 @@ export default function Hero() {
             </a>
           </div>
         </div>
-        <div className="hero-visual" aria-hidden="true">
+        <div className="hero-visual">
           <div className="arch">
-            <div className="arch-glow" />
-            <Leaf className="arch-leaf" />
+            <Photo id="hero" priority />
           </div>
           {full && <HeroBadge />}
         </div>

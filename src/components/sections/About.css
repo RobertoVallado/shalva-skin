@@ -4,11 +4,7 @@
   aspect-ratio: 4 / 5;
   border-radius: var(--radius-lg) var(--radius-lg) var(--radius-pill) var(--radius-pill);
   background: linear-gradient(160deg, var(--sage-light), var(--sage));
-  display: grid;
-  place-items: center;
   overflow: hidden;
   box-shadow: var(--shadow);
 }
-.about-word { font-family: var(--serif); font-size: clamp(3rem, 7vw, 5rem); color: rgb(var(--ivory-rgb) / 0.9); z-index: 1; }
-.about-leaf { position: absolute; width: 55%; top: -6%; right: -8%; color: var(--ivory); opacity: 0.5; transform: rotate(18deg); }
 .signature { font-family: var(--serif); font-style: italic; font-size: 1.3rem; color: var(--cocoa); }

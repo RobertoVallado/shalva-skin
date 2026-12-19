@@ -3,6 +3,7 @@ import { SITE } from "../config/site";
 import { pageUrl, type Variant } from "../config/pages";
 import { SERVICES } from "../data/services";
 import { HOURS } from "../data/hours";
+import { PHOTOS } from "../data/photos";
 
 const escapeAttr = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -78,8 +79,13 @@ export function buildHead(lng: Language, variant: Variant) {
   );
   const geo = `${location.geo.lat};${location.geo.lng}`;
 
+  const hero = PHOTOS.hero;
+  const heroSrcset = hero.sources.map((s) => `${s.src} ${s.width}w`).join(", ");
+
   return [
     `<title>${title}</title>`,
+    // Hero photo is the largest above-the-fold element: fetch it early.
+    `<link rel="preload" as="image" imagesrcset="${heroSrcset}" imagesizes="${hero.sizes}" />`,
     `<meta name="description" content="${description}" />`,
     `<link rel="canonical" href="${url}" />`,
     ...(indexable
