@@ -10,6 +10,7 @@
   },
   "sections": {
     "services": "Tratamientos",
+    "process": "Cómo trabajamos",
     "about": "Nosotros",
     "contact": "Contacto"
   },
@@ -93,5 +94,73 @@
     "tagline": "Piel serena, tú en calma.",
     "location": "Mérida, Yucatán, México",
     "rights": "Todos los derechos reservados."
+  },
+  "full": {
+    "promo": {
+      "text": "Regala serenidad: tarjetas de regalo disponibles en el estudio.",
+      "cta": "Pedir una tarjeta"
+    },
+    "heroBadge": "Shalva · שלווה · serenidad",
+    "intent": {
+      "title": "¿Qué buscas hoy?",
+      "subtitle": "Elige por cómo quieres sentirte, no por el nombre del tratamiento.",
+      "items": {
+        "relax": {
+          "title": "Quiero relajarme",
+          "text": "Rituales lentos, aromas suaves y manos que sueltan la tensión.",
+          "link": "Ver rituales"
+        },
+        "skin": {
+          "title": "Quiero mejorar mi piel",
+          "text": "Manchas, textura, acné o sensibilidad: tratamientos con objetivo claro.",
+          "link": "Ver tratamientos"
+        },
+        "first": {
+          "title": "Es mi primera visita",
+          "text": "Empieza con un diagnóstico y descubre lo que tu piel realmente necesita.",
+          "link": "Agendar diagnóstico"
+        }
+      }
+    },
+    "serviceTags": {
+      "consultation": "Primera visita",
+      "signature": "Firma",
+      "glow": "Luminosidad",
+      "peel": "Manchas y textura",
+      "acne": "Piel equilibrada",
+      "addons": "Complementos"
+    },
+    "process": {
+      "title": "Un cuidado que te acompaña",
+      "steps": [
+        {
+          "title": "Escuchamos",
+          "text": "Conversamos sobre tu piel, tu rutina y lo que quieres sentir."
+        },
+        {
+          "title": "Personalizamos",
+          "text": "Elegimos técnicas y productos según lo que tu piel necesita hoy."
+        },
+        {
+          "title": "Tratamos",
+          "text": "Un ritual consciente, sin prisas, en un espacio tranquilo."
+        },
+        {
+          "title": "Acompañamos",
+          "text": "Seguimiento y recomendaciones para casa entre cada visita."
+        }
+      ]
+    },
+    "aboutValues": [
+      "Escuchar antes de recomendar",
+      "Productos y técnicas adaptados a ti",
+      "Resultados reales, sin presión"
+    ],
+    "gift": {
+      "title": "Regala un momento de calma",
+      "text": "Las tarjetas de regalo de Shalva son el detalle perfecto en Mérida para alguien que merece una pausa.",
+      "cta": "Pedir por WhatsApp",
+      "message": "Hola Shalva, me gustaría una tarjeta de regalo."
+    }
   }
 }

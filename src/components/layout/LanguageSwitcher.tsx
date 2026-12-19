@@ -1,9 +1,12 @@
 import { useTranslation } from "react-i18next";
 import { DEFAULT_LANGUAGE, LANGUAGE_META, LANGUAGES } from "../../i18n";
+import { pagePath } from "../../config/pages";
+import { useVariant } from "../../hooks/useVariant";
 
-/** Links between the per-language URLs (crawlable, unlike a JS toggle). */
+/** Links between the per-language URLs of the current page version. */
 export default function LanguageSwitcher() {
   const { i18n, t } = useTranslation();
+  const variant = useVariant();
   const current = i18n.resolvedLanguage ?? DEFAULT_LANGUAGE;
 
   return (
@@ -11,7 +14,7 @@ export default function LanguageSwitcher() {
       {LANGUAGES.map((lng) => (
         <a
           key={lng}
-          href={LANGUAGE_META[lng].path}
+          href={pagePath(lng, variant)}
           hrefLang={LANGUAGE_META[lng].htmlLang}
           lang={lng}
           aria-current={current === lng ? "page" : undefined}

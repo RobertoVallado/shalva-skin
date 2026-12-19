@@ -1,0 +1,80 @@
+/* Styles used only by the full (presentation) version. */
+
+.promo-strip {
+  background: var(--sage-deep);
+  color: var(--ivory);
+  font-size: 0.85rem;
+  padding: 0.55rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem 1.2rem;
+}
+.promo-strip a { text-decoration: underline; text-underline-offset: 3px; }
+
+.hero-badge {
+  position: absolute;
+  bottom: 8%;
+  left: 0;
+  background: var(--ivory);
+  padding: 0.8rem 1.2rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  box-shadow: var(--shadow);
+}
+
+.intent-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 2.2rem 2rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.intent-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.intent-card p { flex: 1; }
+.intent-icon { font-size: 1.6rem; color: var(--clay); margin-bottom: 0.6rem; }
+.text-link { align-self: flex-start; font-size: 0.82rem; border-bottom: 1px solid var(--clay); padding-bottom: 2px; }
+
+.service-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.9rem; }
+.service-tag { font-size: 0.7rem; color: var(--sage-deep); }
+.service-duration { font-size: 0.85rem; color: var(--text-muted); }
+
+.process-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  counter-reset: step;
+}
+.process-step { counter-increment: step; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+.process-step::before {
+  content: counter(step, decimal-leading-zero);
+  display: block;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 3rem;
+  line-height: 1;
+  color: var(--clay);
+  margin-bottom: 0.8rem;
+}
+
+.about-values { list-style: none; padding: 0; margin: 1.6rem 0 0; display: grid; gap: 0.7rem; }
+.about-values li::before { content: "✦"; color: var(--clay); margin-right: 0.6em; }
+
+.gift { background: var(--cocoa); color: var(--ivory); padding: 3.5rem 0; }
+.gift-inner { display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
+.gift h2 { font-style: italic; margin-bottom: 0.3rem; }
+.gift p { color: var(--sand); margin: 0; max-width: 36rem; }
+.btn-light { background: var(--ivory); color: var(--cocoa); }
+.btn-light:hover { background: var(--white); }
+
+@media (max-width: 980px) {
+  .process-list { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 760px) {
+  .process-list { grid-template-columns: 1fr; }
+}

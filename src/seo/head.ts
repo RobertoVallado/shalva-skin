@@ -1,12 +1,11 @@
 import i18n, { LANGUAGE_META, LANGUAGES, DEFAULT_LANGUAGE, type Language } from "../i18n";
 import { SITE } from "../config/site";
+import { pageUrl, type Variant } from "../config/pages";
 import { SERVICES } from "../data/services";
 import { HOURS } from "../data/hours";
 
 const escapeAttr = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-
-export const pageUrl = (lng: Language) => `${SITE.url}${LANGUAGE_META[lng].path}`;
 
 /** schema.org LocalBusiness data for Google's local results. */
 export function structuredData(lng: Language) {
@@ -57,8 +56,11 @@ export function structuredData(lng: Language) {
   };
 }
 
-/** <head> tags for one language version of the page. */
-export function buildHead(lng: Language) {
+/**
+ * <head> tags for one page. The full (presentation) version is noindex and points its
+ * canonical at the public page, so it never competes with it in search.
+ */
+export function buildHead(lng: Language, variant: Variant) {
   const t = i18n.getFixedT(lng);
   const meta = LANGUAGE_META[lng];
   const { location } = SITE;
@@ -66,6 +68,7 @@ export function buildHead(lng: Language) {
   const description = escapeAttr(t("meta.description"));
   const ogDescription = escapeAttr(t("meta.ogDescription"));
   const url = pageUrl(lng);
+  const indexable = variant === "minimal";
 
   const alternates = LANGUAGES.map(
     (l) => `<link rel="alternate" hreflang="${LANGUAGE_META[l].htmlLang}" href="${pageUrl(l)}" />`
@@ -79,8 +82,9 @@ export function buildHead(lng: Language) {
     `<title>${title}</title>`,
     `<meta name="description" content="${description}" />`,
     `<link rel="canonical" href="${url}" />`,
-    ...alternates,
-    `<link rel="alternate" hreflang="x-default" href="${pageUrl(DEFAULT_LANGUAGE)}" />`,
+    ...(indexable
+      ? [...alternates, `<link rel="alternate" hreflang="x-default" href="${pageUrl(DEFAULT_LANGUAGE)}" />`]
+      : [`<meta name="robots" content="noindex, follow" />`]),
     `<meta name="geo.region" content="${location.regionCode}" />`,
     `<meta name="geo.placename" content="${location.locality}, ${location.region}" />`,
     `<meta name="geo.position" content="${geo}" />`,
@@ -95,6 +99,8 @@ export function buildHead(lng: Language) {
     `<meta name="twitter:card" content="summary" />`,
     `<meta name="twitter:title" content="${title}" />`,
     `<meta name="twitter:description" content="${ogDescription}" />`,
-    `<script type="application/ld+json">${JSON.stringify(structuredData(lng)).replace(/</g, "\\u003c")}</script>`,
+    ...(indexable
+      ? [`<script type="application/ld+json">${JSON.stringify(structuredData(lng)).replace(/</g, "\\u003c")}</script>`]
+      : []),
   ].join("\n    ");
 }

@@ -10,6 +10,7 @@
   },
   "sections": {
     "services": "Treatments",
+    "process": "Our approach",
     "about": "About",
     "contact": "Contact"
   },
@@ -93,5 +94,73 @@
     "tagline": "Serene skin, a calmer you.",
     "location": "Mérida, Yucatán, Mexico",
     "rights": "All rights reserved."
+  },
+  "full": {
+    "promo": {
+      "text": "Give the gift of calm: gift cards available at the studio.",
+      "cta": "Request a gift card"
+    },
+    "heroBadge": "Shalva · שלווה · serenity",
+    "intent": {
+      "title": "What are you looking for today?",
+      "subtitle": "Choose by how you want to feel, not by a treatment name.",
+      "items": {
+        "relax": {
+          "title": "I want to relax",
+          "text": "Slow rituals, soft scents and hands that melt the tension away.",
+          "link": "See rituals"
+        },
+        "skin": {
+          "title": "I want better skin",
+          "text": "Dark spots, texture, breakouts or sensitivity: treatments with a clear goal.",
+          "link": "See treatments"
+        },
+        "first": {
+          "title": "It's my first visit",
+          "text": "Start with a consultation and discover what your skin really needs.",
+          "link": "Book a consultation"
+        }
+      }
+    },
+    "serviceTags": {
+      "consultation": "First visit",
+      "signature": "Signature",
+      "glow": "Radiance",
+      "peel": "Spots & texture",
+      "acne": "Balanced skin",
+      "addons": "Add-ons"
+    },
+    "process": {
+      "title": "Care that stays with you",
+      "steps": [
+        {
+          "title": "We listen",
+          "text": "We talk about your skin, your routine and how you want to feel."
+        },
+        {
+          "title": "We personalize",
+          "text": "We choose techniques and products for what your skin needs today."
+        },
+        {
+          "title": "We treat",
+          "text": "A mindful, unhurried ritual in a calm space."
+        },
+        {
+          "title": "We follow up",
+          "text": "Home-care guidance and check-ins between every visit."
+        }
+      ]
+    },
+    "aboutValues": [
+      "Listening before recommending",
+      "Products and techniques adapted to you",
+      "Real results, no pressure"
+    ],
+    "gift": {
+      "title": "Give a moment of calm",
+      "text": "Shalva gift cards are the perfect gesture in Mérida for someone who deserves a pause.",
+      "cta": "Request on WhatsApp",
+      "message": "Hi Shalva, I'd like a gift card."
+    }
   }
 }
