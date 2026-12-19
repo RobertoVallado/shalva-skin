@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Shalva Skin Studio · At-home facials in Mérida",
-    "description": "At-home facial treatments in Mérida, Yucatán: deep cleanse, high frequency, Hi-fu and foot massage. Book on WhatsApp.",
+    "description": "At-home facial treatments in Mérida, Yucatán: deep cleanse, high frequency, HIFU and foot massage. Book on WhatsApp.",
     "ogDescription": "At-home facial treatments in Mérida, Yucatán.",
     "ogImageAlt": "Shalva Skin Studio logo with its at-home facial treatments in Mérida and WhatsApp number"
   },
@@ -11,7 +11,7 @@
   },
   "sections": {
     "services": "Treatments",
-    "about": "About",
+    "appointment": "Your visit",
     "contact": "Contact"
   },
   "whatsapp": {
@@ -30,35 +30,56 @@
     "subtitle": "We bring comfort and skin care to your home, in Mérida and surrounding areas."
   },
   "services": {
+    "title": "At-home facials in Mérida",
     "subtitle": "Facial and relaxation treatments in the comfort of your home.",
     "items": {
       "deepCleanse": {
         "name": "Deep cleanse",
-        "text": "A facial cleanse that removes impurities and dead skin cells to renew your skin."
+        "text": "A skin assessment and a personalized deep cleanse: gentle exfoliation, steam, extractions as your skin needs, a hydrating mask and a relaxing facial massage. We finish with moisturizer and sunscreen.",
+        "detail": "Ideal for renewing your skin, clearing impurities and bringing back its glow."
       },
       "highFrequency": {
         "name": "Cleanse + high frequency",
-        "text": "A deep cleanse finished with high frequency, which helps purify and revitalize the skin."
+        "text": "Everything in the deep cleanse, complemented with high frequency based on your skin assessment.",
+        "detail": "Ideal as support for breakout-prone skin, or for a more thorough cleanse."
       },
       "hifu": {
-        "name": "Cleanse + Hi-fu",
-        "text": "A deep cleanse with Hi-fu, focused ultrasound that helps firm and revitalize the skin."
+        "name": "Cleanse + HIFU",
+        "text": "Everything in the deep cleanse, complemented with HIFU (high-intensity focused ultrasound) based on your skin assessment.",
+        "detail": "Aims to improve the look of firmness and glow. Results vary and are reviewed session by session."
       },
       "footMassage": {
         "name": "Foot massage",
-        "text": "A relaxing massage that eases tired feet and helps you unwind."
+        "text": "A relaxing massage to ease tiredness and round off your self-care moment.",
+        "detail": "It can be added to your facial."
       }
     },
-    "title": "At-home facials in Mérida"
+    "note": {
+      "title": "Before your session",
+      "text": "Every skin is different: before your session we assess what yours needs and tailor the treatment. Devices are not used during pregnancy, or with a pacemaker or metal implants in the mouth or face. Tell us about your case on WhatsApp and we'll guide you."
+    }
   },
-  "about": {
-    "title": "Shalva means serenity",
-    "text": "We believe healthy skin starts with calm. That's why we bring our treatments to your home in Mérida: we listen, choose what's best for your skin and take care of every detail, unhurried and with no exaggerated promises.",
-    "signature": "The Shalva team"
+  "appointment": {
+    "title": "How your at-home visit works",
+    "intro": "We believe healthy skin starts with calm. That's why we bring our treatments to your home in Mérida: we listen, choose what's best for your skin and take care of every detail, unhurried.",
+    "items": {
+      "setup": {
+        "title": "What I bring and what you need",
+        "text": "I bring everything: my treatment bed, products, tools and an extension cord. You only need a space of at least 2 × 2 meters and a power outlet nearby."
+      },
+      "cost": {
+        "title": "Home visit fee",
+        "text": "The home visit fee is separate and depends on your area. Message us on WhatsApp to confirm availability for your area and time, and to get a quote for your treatment."
+      },
+      "policies": {
+        "title": "Policies in brief",
+        "text": "Your appointment is confirmed with a deposit, which is deducted from your service. The home visit fee is separate, depending on your area. If you need to reschedule, let us know at least 24 hours ahead. When you book on WhatsApp, we'll share the full policies."
+      }
+    }
   },
   "photos": {
     "hero": "Facial mask being applied with a brush",
-    "about": "Wooden face brush, soap, candle and white flowers on marble"
+    "appointment": "Wooden face brush, soap, candle and white flowers on marble"
   },
   "contact": {
     "title": "Let's talk",
@@ -98,7 +119,7 @@
     "formHint": "If you'd rather write it down"
   },
   "footer": {
-    "tagline": "Bringing comfort to your home.",
+    "tagline": "Your skin changes. Your care should too.",
     "location": "At-home facials in Mérida, Yucatán",
     "rights": "All rights reserved."
   }

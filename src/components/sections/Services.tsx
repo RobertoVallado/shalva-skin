@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { SERVICES } from "../../data/services";
+import Disclosure from "../ui/Disclosure";
 import Section from "../ui/Section";
 import SectionHeading from "../ui/SectionHeading";
 import WhatsAppLink from "../ui/WhatsAppLink";
@@ -11,14 +12,19 @@ export default function Services() {
   return (
     <Section anchor="services" className="services">
       <SectionHeading align="center" title={t("services.title")} subtitle={t("services.subtitle")} />
-      <ul className="card-grid service-list">
+      <div className="card service-panel">
         {SERVICES.map((id) => (
-          <li key={id} className="card service-card">
-            <h3>{t(`services.items.${id}.name`)}</h3>
+          <Disclosure key={id} title={t(`services.items.${id}.name`)}>
             <p>{t(`services.items.${id}.text`)}</p>
-          </li>
+            <p className="detail">{t(`services.items.${id}.detail`)}</p>
+          </Disclosure>
         ))}
-      </ul>
+      </div>
+      <div className="service-note">
+        <Disclosure variant="note" title={t("services.note.title")}>
+          <p>{t("services.note.text")}</p>
+        </Disclosure>
+      </div>
       <div className="services-cta">
         <WhatsAppLink className="btn btn-primary">{t("common.whatsapp")}</WhatsAppLink>
       </div>

@@ -1,7 +1,7 @@
 import ContactBubble from "./components/layout/ContactBubble";
 import Footer from "./components/layout/Footer";
 import Header from "./components/layout/Header";
-import About from "./components/sections/About";
+import Appointment from "./components/sections/Appointment";
 import Contact from "./components/sections/Contact";
 import Hero from "./components/sections/Hero";
 import Services from "./components/sections/Services";
@@ -13,7 +13,7 @@ export default function App() {
       <main>
         <Hero />
         <Services />
-        <About />
+        <Appointment />
         <Contact />
       </main>
       <Footer />

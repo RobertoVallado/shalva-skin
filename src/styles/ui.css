@@ -19,7 +19,7 @@
 .lead { font-size: 1.12rem; max-width: 34rem; }
 .section-head.center .lead { margin-inline: auto; }
 
-/* Photos fill their shaped frame (.arch, .about-frame) */
+/* Photos fill their shaped frame (.arch, .appointment-frame) */
 .photo { display: block; width: 100%; height: 100%; object-fit: cover; }
 
 /* Buttons & links */

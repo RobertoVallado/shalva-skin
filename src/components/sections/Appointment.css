@@ -1,0 +1,22 @@
+.appointment-frame {
+  position: relative;
+  max-width: 420px;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-pill) var(--radius-pill);
+  background: linear-gradient(160deg, var(--tint), var(--sage));
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.appointment-list { margin-bottom: 2rem; }
+.appointment-list .disclosure-title { font-size: 1.35rem; }
+
+/* Phones: a short, wide frame so the content is not pushed a full screen down. */
+@media (max-width: 980px) {
+  .appointment-frame {
+    max-width: none;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    max-height: 300px;
+    border-radius: var(--radius-lg) var(--radius-lg) 120px 120px;
+  }
+}

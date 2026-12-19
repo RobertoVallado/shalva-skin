@@ -32,8 +32,8 @@ src/
   hooks/       useScrolled
   components/
     layout/    Header, Footer, NavLinks, LanguageSwitcher, ContactBubble (floating contact button)
-    sections/  Hero, Services, About, Contact
-    ui/        Section, SectionHeading, Logo, Anchor, WhatsAppLink, Icon, Photo
+    sections/  Hero, Services (accordion), Appointment (how a visit works, policies), Contact
+    ui/        Section, SectionHeading, Disclosure (accordion), Logo, Anchor, WhatsAppLink, Icon, Photo
     forms/     ContactForm, Field
   styles/      fonts (self-hosted), tokens, base, layout, shared ui classes (component CSS is colocated)
   assets/      brand (logo SVGs), photos (WebP), fonts (woff2)
@@ -65,7 +65,8 @@ Fonts (Cormorant Garamond, Karla) are self-hosted in `src/assets/fonts/` and pre
 ## Editing content
 
 - Copy for both languages: `src/i18n/locales/{es,en}.json`. Keys are type-checked, and both files must have the same keys.
-- Add or reorder a treatment: edit the id list in `src/data/services.ts` and add `services.items.<id>` (name, text) to both locales.
+- Add or reorder a treatment: edit the id list in `src/data/services.ts` and add `services.items.<id>` (name, text, detail) to both locales. Treatments open as an accordion (`src/components/ui/Disclosure.tsx`).
+- "How your at-home visit works": item order in `src/data/appointment.ts`, copy in `appointment.items.<id>` (title, text).
 - The site's goal is contact, not sales: no prices are listed, and every call to action opens WhatsApp or goes to the contact form.
 
 ## Deploy
@@ -101,6 +102,6 @@ Stock photos, free for commercial use. Attribution isn't required, but they're l
 | File | Source | Photographer | License |
 |---|---|---|---|
 | `src/assets/photos/hero-facial-*.webp` (cropped) | https://unsplash.com/photos/RbIcMsh0NSk | kimia kazemi | [Unsplash License](https://unsplash.com/license) |
-| `src/assets/photos/about-spa-essentials-*.webp` (cropped) | https://www.pexels.com/photo/shower-bath-essentials-for-daily-routine-6690828/ | Tara Winstead | [Pexels License](https://www.pexels.com/license/) |
+| `src/assets/photos/spa-essentials-*.webp` (cropped) | https://www.pexels.com/photo/shower-bath-essentials-for-daily-routine-6690828/ | Tara Winstead | [Pexels License](https://www.pexels.com/license/) |
 
 To add or swap a photo: export WebP at 480 and 800 px wide (quality ~72), place them in `src/assets/photos/`, register them in `src/data/photos.ts`, and add `photos.<id>` alt text to both locales.

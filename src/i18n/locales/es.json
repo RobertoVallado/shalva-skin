@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Shalva Skin Studio · Faciales a domicilio en Mérida",
-    "description": "Tratamientos faciales a domicilio en Mérida, Yucatán: limpieza profunda, alta frecuencia, Hi-fu y masaje de pies. Agenda tu cita por WhatsApp.",
+    "description": "Tratamientos faciales a domicilio en Mérida, Yucatán: limpieza profunda, alta frecuencia, HIFU y masaje de pies. Agenda tu cita por WhatsApp.",
     "ogDescription": "Tratamientos faciales a domicilio en Mérida, Yucatán.",
     "ogImageAlt": "Logotipo de Shalva Skin Studio con sus tratamientos faciales a domicilio en Mérida y su WhatsApp"
   },
@@ -11,7 +11,7 @@
   },
   "sections": {
     "services": "Tratamientos",
-    "about": "Nosotros",
+    "appointment": "Tu cita",
     "contact": "Contacto"
   },
   "whatsapp": {
@@ -30,35 +30,56 @@
     "subtitle": "Llevamos confort y el cuidado de tu piel hasta tu hogar, en Mérida y alrededores."
   },
   "services": {
+    "title": "Faciales a domicilio en Mérida",
     "subtitle": "Tratamientos faciales y de relajación en la comodidad de tu casa.",
     "items": {
       "deepCleanse": {
         "name": "Limpieza profunda",
-        "text": "Limpieza facial que retira impurezas y células muertas para renovar tu piel."
+        "text": "Valoración de tu piel y limpieza profunda personalizada: exfoliación suave, vapor, extracción según lo que tu piel necesite, mascarilla hidratante y masaje facial relajante. Cerramos con hidratación y protector solar.",
+        "detail": "Ideal para renovar la piel, retirar impurezas y recuperar luminosidad."
       },
       "highFrequency": {
         "name": "Limpieza + alta frecuencia",
-        "text": "Limpieza profunda complementada con alta frecuencia, que ayuda a purificar y revitalizar la piel."
+        "text": "Todo lo de la limpieza profunda, complementada con alta frecuencia según la valoración de tu piel.",
+        "detail": "Ideal como apoyo para pieles con tendencia a brotes o que buscan una limpieza más completa."
       },
       "hifu": {
-        "name": "Limpieza + Hi-fu",
-        "text": "Limpieza profunda con Hi-fu, ultrasonido focalizado que ayuda a reafirmar y revitalizar la piel."
+        "name": "Limpieza + HIFU",
+        "text": "Todo lo de la limpieza profunda, complementada con HIFU (ultrasonido focalizado de alta intensidad) según la valoración de tu piel.",
+        "detail": "Busca mejorar la apariencia de firmeza y luminosidad. Los resultados varían y se valoran sesión a sesión."
       },
       "footMassage": {
         "name": "Masaje de pies",
-        "text": "Masaje relajante que alivia el cansancio de tus pies y te ayuda a descansar."
+        "text": "Masaje relajante para aliviar el cansancio y cerrar tu momento de cuidado.",
+        "detail": "Puede agregarse como complemento de tu facial."
       }
     },
-    "title": "Faciales a domicilio en Mérida"
+    "note": {
+      "title": "Antes de tu sesión",
+      "text": "Cada piel es distinta: antes de tu sesión valoramos qué necesita la tuya y adaptamos el tratamiento. La aparatología no se aplica en embarazo, marcapasos o implantes metálicos en boca o rostro. Cuéntanos tu caso por WhatsApp y te orientamos."
+    }
   },
-  "about": {
-    "title": "Shalva significa serenidad",
-    "text": "Creemos que una piel sana empieza con calma. Por eso llevamos nuestros tratamientos hasta tu hogar en Mérida: te escuchamos, elegimos lo mejor para tu piel y cuidamos cada detalle, sin prisas y sin promesas exageradas.",
-    "signature": "El equipo de Shalva"
+  "appointment": {
+    "title": "Cómo es tu cita a domicilio",
+    "intro": "Creemos que una piel sana empieza con calma. Por eso llevamos nuestros tratamientos hasta tu hogar en Mérida: te escuchamos, elegimos lo mejor para tu piel y cuidamos cada detalle, sin prisas.",
+    "items": {
+      "setup": {
+        "title": "Qué llevo y qué necesitas",
+        "text": "Yo llevo todo: mi camilla, productos, herramientas y extensión. Tú solo necesitas un espacio de al menos 2 × 2 metros y una conexión eléctrica cercana."
+      },
+      "cost": {
+        "title": "Costo a domicilio",
+        "text": "El costo a domicilio es aparte y depende de tu zona. Escríbenos por WhatsApp para confirmar disponibilidad de zona y horario y cotizar tu tratamiento."
+      },
+      "policies": {
+        "title": "Políticas breves",
+        "text": "Tu cita se confirma con un anticipo, que se descuenta de tu servicio. El costo a domicilio es aparte según tu zona. Si necesitas cambiar tu cita, avísanos con al menos 24 horas. Al agendar por WhatsApp te compartimos las políticas completas."
+      }
+    }
   },
   "photos": {
     "hero": "Aplicación de mascarilla facial con brocha",
-    "about": "Cepillo facial de madera, jabón, vela y flores blancas sobre mármol"
+    "appointment": "Cepillo facial de madera, jabón, vela y flores blancas sobre mármol"
   },
   "contact": {
     "title": "Hablemos",
@@ -98,7 +119,7 @@
     "formHint": "Si prefieres escribirlo con calma"
   },
   "footer": {
-    "tagline": "Llevamos confort hasta tu hogar.",
+    "tagline": "Tu piel cambia. Tu cuidado también.",
     "location": "Faciales a domicilio en Mérida, Yucatán",
     "rights": "Todos los derechos reservados."
   }
