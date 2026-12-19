@@ -1,5 +1,6 @@
 import type { Variant } from "./config/pages";
 import { VariantContext } from "./hooks/useVariant";
+import ContactBubble from "./components/layout/ContactBubble";
 import Footer from "./components/layout/Footer";
 import Header from "./components/layout/Header";
 import About from "./components/sections/About";
@@ -28,6 +29,7 @@ export default function App({ variant }: { variant: Variant }) {
         <Contact />
       </main>
       <Footer />
+      <ContactBubble />
     </VariantContext.Provider>
   );
 }

@@ -41,10 +41,10 @@ src/
   entry-server.tsx  render used by scripts/prerender.mjs
   hooks/       useScrolled, useVariant
   components/
-    layout/    Header, Footer, NavLinks, LanguageSwitcher
+    layout/    Header, Footer, NavLinks, LanguageSwitcher, ContactBubble (floating contact button)
     sections/  Hero, Services, About, Contact
     full/      extras for the presentation version only
-    ui/        Section, SectionHeading, Logo, Anchor, WhatsAppLink, Leaf
+    ui/        Section, SectionHeading, Logo, Anchor, WhatsAppLink, Icon, Leaf
     forms/     ContactForm, Field
   styles/      tokens, base, layout, shared ui classes (component CSS is colocated)
 ```

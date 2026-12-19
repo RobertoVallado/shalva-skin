@@ -90,6 +90,15 @@
     "emailInvalid": "Ingresa un correo válido",
     "messageRequired": "El mensaje es obligatorio"
   },
+  "bubble": {
+    "open": "Abrir opciones de contacto",
+    "close": "Cerrar opciones de contacto",
+    "title": "¿Dudas antes de agendar?",
+    "subtitle": "Te respondemos personalmente.",
+    "whatsappHint": "La forma más rápida",
+    "email": "Correo",
+    "formHint": "Si prefieres escribirlo con calma"
+  },
   "footer": {
     "tagline": "Piel serena, tú en calma.",
     "location": "Mérida, Yucatán, México",

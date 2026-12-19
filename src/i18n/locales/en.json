@@ -90,6 +90,15 @@
     "emailInvalid": "Please enter a valid email",
     "messageRequired": "Message is required"
   },
+  "bubble": {
+    "open": "Open contact options",
+    "close": "Close contact options",
+    "title": "Questions before booking?",
+    "subtitle": "We answer every message personally.",
+    "whatsappHint": "The quickest way",
+    "email": "Email",
+    "formHint": "If you'd rather write it down"
+  },
   "footer": {
     "tagline": "Serene skin, a calmer you.",
     "location": "Mérida, Yucatán, Mexico",
