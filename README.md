@@ -21,29 +21,19 @@ npm run build
 npm run deploy   # builds, then publishes dist/ to the gh-pages branch
 ```
 
-## Page versions
-
-| URL | Version |
-|---|---|
-| `/`, `/en/` | **Public site** (minimal). Indexed, in the sitemap. |
-| `/completo/`, `/en/completo/` | **Presentation version** (longer, for client review). `noindex`, canonical points to the public page, not in the sitemap. |
-
-Both share the same sections and design. The full version adds extras (promo strip, intent picker, process steps, gift card band, service tags and durations, about values). Everything specific to it lives in `src/components/full/` and the `full` key of each locale. To retire it: delete that folder and key, the `full` entry in `src/config/pages.ts`, and the `full &&` lines the type checker then flags.
-
 ## Structure
 
 ```
 src/
-  config/      site.ts (business details, links), sections.ts (anchors + nav), pages.ts (languages x versions)
+  config/      site.ts (business details, links), sections.ts (anchors + nav), pages.ts (one page per language)
   data/        language-neutral content: treatment ids, opening hours, photos
   i18n/        i18next setup, language URLs, typed keys, locales/{es,en}.json
   seo/         head.ts: per-language meta, hreflang, Open Graph, geo tags, schema.org BeautySalon
   entry-server.tsx  render used by scripts/prerender.mjs
-  hooks/       useScrolled, useVariant
+  hooks/       useScrolled
   components/
     layout/    Header, Footer, NavLinks, LanguageSwitcher, ContactBubble (floating contact button)
     sections/  Hero, Services, About, Contact
-    full/      extras for the presentation version only
     ui/        Section, SectionHeading, Logo, Anchor, WhatsAppLink, Icon, Photo
     forms/     ContactForm, Field
   styles/      tokens, base, layout, shared ui classes (component CSS is colocated)
@@ -78,7 +68,7 @@ Defined in `src/styles/tokens.css`:
 
 | Token | Color | Use |
 |---|---|---|
-| `--olive-strong` | `#55644F` | Buttons, headings, dark bands (footer, gift band) |
+| `--olive-strong` | `#55644F` | Buttons, headings, small labels, footer and contact button |
 | `--olive` | `#7C8B6F` | Subtitles, labels, icons |
 | `--sage` | `#929E86` | Logo green; soft backgrounds and details |
 | `--cream` | `#FCF9F2` | Page background (the logo's background) |

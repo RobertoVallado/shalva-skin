@@ -1,14 +1,11 @@
 import { useTranslation } from "react-i18next";
 import { SECTION_IDS, sectionHref } from "../../config/sections";
-import { useVariant } from "../../hooks/useVariant";
-import HeroBadge from "../full/HeroBadge";
 import Photo from "../ui/Photo";
 import WhatsAppLink from "../ui/WhatsAppLink";
 import "./Hero.css";
 
 export default function Hero() {
   const { t } = useTranslation();
-  const full = useVariant() === "full";
   return (
     <section id={SECTION_IDS.home} className="hero">
       <div className="container hero-grid">
@@ -31,7 +28,6 @@ export default function Hero() {
           <div className="arch">
             <Photo id="hero" priority />
           </div>
-          {full && <HeroBadge />}
         </div>
       </div>
     </section>

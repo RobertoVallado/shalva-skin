@@ -10,7 +10,6 @@
   },
   "sections": {
     "services": "Tratamientos",
-    "process": "Cómo trabajamos",
     "about": "Nosotros",
     "contact": "Contacto"
   },
@@ -100,71 +99,5 @@
     "tagline": "Llevamos confort hasta tu hogar.",
     "location": "Faciales a domicilio en Mérida, Yucatán",
     "rights": "Todos los derechos reservados."
-  },
-  "full": {
-    "promo": {
-      "text": "Regala serenidad: pregunta por nuestras tarjetas de regalo.",
-      "cta": "Pedir una tarjeta"
-    },
-    "heroBadge": "Shalva · שלווה · serenidad",
-    "intent": {
-      "title": "¿Qué buscas hoy?",
-      "subtitle": "Elige por cómo quieres sentirte, no por el nombre del tratamiento.",
-      "items": {
-        "relax": {
-          "title": "Quiero relajarme",
-          "text": "Un masaje de pies o un facial sin prisas, en la calma de tu casa.",
-          "link": "Ver tratamientos"
-        },
-        "skin": {
-          "title": "Quiero mejorar mi piel",
-          "text": "Limpieza profunda, alta frecuencia o Hi-fu, según lo que tu piel necesita.",
-          "link": "Ver tratamientos"
-        },
-        "first": {
-          "title": "Es mi primera vez",
-          "text": "Escríbenos y te ayudamos a elegir el tratamiento ideal para ti.",
-          "link": "Escríbenos"
-        }
-      }
-    },
-    "serviceTags": {
-      "deepCleanse": "Esencial",
-      "highFrequency": "Purificante",
-      "hifu": "Reafirmante",
-      "footMassage": "Relajación"
-    },
-    "process": {
-      "title": "Un cuidado que te acompaña",
-      "steps": [
-        {
-          "title": "Escuchamos",
-          "text": "Conversamos sobre tu piel, tu rutina y lo que quieres sentir."
-        },
-        {
-          "title": "Personalizamos",
-          "text": "Elegimos el tratamiento según lo que tu piel necesita hoy."
-        },
-        {
-          "title": "Tratamos",
-          "text": "Un ritual consciente, sin prisas, en la comodidad de tu hogar."
-        },
-        {
-          "title": "Acompañamos",
-          "text": "Recomendaciones para cuidar tu piel entre cada visita."
-        }
-      ]
-    },
-    "aboutValues": [
-      "Escuchar antes de recomendar",
-      "Productos y técnicas adaptados a ti",
-      "Resultados reales, sin presión"
-    ],
-    "gift": {
-      "title": "Regala un momento de calma",
-      "text": "Las tarjetas de regalo de Shalva son el detalle perfecto en Mérida para alguien que merece una pausa.",
-      "cta": "Pedir por WhatsApp",
-      "message": "Hola Shalva, me gustaría una tarjeta de regalo."
-    }
   }
 }

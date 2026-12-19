@@ -2,13 +2,12 @@ import { StrictMode } from "react";
 import { createRoot, hydrateRoot } from "react-dom/client";
 import "./styles/index.css";
 import i18n from "./i18n";
-import { variantFromPath } from "./config/pages";
 import App from "./App";
 
 const root = document.getElementById("root")!;
 const app = (
   <StrictMode>
-    <App variant={variantFromPath(window.location.pathname)} />
+    <App />
   </StrictMode>
 );
 
