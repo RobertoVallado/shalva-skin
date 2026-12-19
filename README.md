@@ -70,16 +70,13 @@ Fonts (Cormorant Garamond, Karla) are self-hosted in `src/assets/fonts/` and pre
 
 ## Deploy
 
-Every push to `main` builds and publishes the site with GitHub Actions (`.github/workflows/deploy.yml`). Pages is set to deploy from GitHub Actions.
+Every push to `main` builds and publishes the site to https://shalvaskinstudio.com with GitHub Actions (`.github/workflows/deploy.yml`). Pages deploys from GitHub Actions, with the custom domain set in Settings > Pages and HTTPS enforced. The old address, https://robertovallado.github.io/shalva-skin/, redirects to the domain.
 
-Until the domain is ready, the site is served at https://robertovallado.github.io/shalva-skin/. The repo variable `SITE_URL` (Settings > Secrets and variables > Actions > Variables) is set to that URL, so links, canonical URLs, the sitemap and the share image all point there. To build locally for it: `VITE_SITE_URL=https://robertovallado.github.io/shalva-skin npm run build`.
+DNS (GoDaddy): four A records on `@` to `185.199.108.153`, `185.199.109.153`, `185.199.110.153` and `185.199.111.153`, four AAAA records to `2606:50c0:8000::153` through `2606:50c0:8003::153`, and a `www` CNAME to `robertovallado.github.io`.
 
-To switch to shalvaskinstudio.com:
+Building for another address (a staging copy, for example): set the repo variable `SITE_URL` (Settings > Secrets and variables > Actions > Variables), or `VITE_SITE_URL` locally. It overrides `siteUrl` from `src/config/settings.json`, and its path becomes the base the site is served from.
 
-1. At the DNS provider: A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, plus a `www` CNAME to `robertovallado.github.io`.
-2. In Settings > Pages, enter `shalvaskinstudio.com` as the custom domain, then tick Enforce HTTPS once the certificate is issued. (With Actions deploys, `public/CNAME` is kept only as a record; GitHub uses the setting.)
-3. Delete the `SITE_URL` repo variable and rerun the workflow (Actions > Deploy to GitHub Pages > Run workflow). The build then uses `siteUrl` from `src/config/settings.json`.
-4. Submit `https://shalvaskinstudio.com/sitemap.xml` in Google Search Console.
+After launch, submit `https://shalvaskinstudio.com/sitemap.xml` in Google Search Console.
 
 ## Brand assets
 
