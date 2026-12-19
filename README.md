@@ -7,7 +7,8 @@ Built from the [personal-hub react landing page](https://github.com/RobertoValla
 ## Stack
 
 - React 18 + Vite + TypeScript
-- react-i18next: Spanish (default) and English, with browser detection and the choice remembered
+- react-i18next: Spanish (default, at `/`) and English (at `/en/`)
+- Static prerendering at build time, so each language ships as full HTML with its own SEO tags
 - Formspree contact form
 - GitHub Pages, with a custom domain set in `public/CNAME`
 
@@ -26,7 +27,9 @@ npm run deploy   # builds, then publishes dist/ to the gh-pages branch
 src/
   config/      site.ts (business details, links), sections.ts (anchors + nav order)
   data/        language-neutral content: services, intents, hours
-  i18n/        i18next setup, typed keys, locales/{es,en}.json
+  i18n/        i18next setup, language URLs, typed keys, locales/{es,en}.json
+  seo/         head.ts: per-language meta, hreflang, Open Graph, geo tags, schema.org BeautySalon
+  entry-server.tsx  render used by scripts/prerender.mjs
   hooks/       useScrolled, useWhatsAppHref
   components/
     layout/    Header, Footer, NavLinks, PromoStrip, LanguageSwitcher
@@ -35,6 +38,12 @@ src/
     forms/     ContactForm, Field
   styles/      tokens, base, layout, shared ui classes (component CSS is colocated)
 ```
+
+## SEO
+
+Targets searches for Mérida, Yucatán. `npm run build` writes `dist/index.html` (es-MX) and `dist/en/index.html` (en). Each has its own title, description, canonical URL, hreflang alternates, Open Graph tags, geo tags and schema.org `BeautySalon` structured data, all generated from `src/config/site.ts`, `src/data/*` and the locales. The build also writes `sitemap.xml`. `robots.txt` lives in `public/`.
+
+Before launch, fill in the street address, postal code, exact coordinates and phone in `src/config/site.ts`. Then submit the sitemap in Google Search Console and create a Google Business Profile with the same name, address and phone.
 
 ## Editing content
 

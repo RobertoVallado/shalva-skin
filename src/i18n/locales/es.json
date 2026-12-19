@@ -1,7 +1,8 @@
 {
   "meta": {
-    "title": "Shalva Skin Studio — Cuidado facial personalizado",
-    "description": "Faciales personalizados, tratamientos de piel y rituales de bienestar en Shalva Skin Studio."
+    "title": "Shalva Skin Studio",
+    "description": "Estudio de cuidado facial en Mérida, Yucatán. Faciales personalizados, peelings, tratamiento para acné, cejas y pestañas. Agenda tu diagnóstico de piel.",
+    "ogDescription": "Faciales personalizados y rituales de cuidado de la piel en Mérida, Yucatán."
   },
   "common": {
     "book": "Agendar cita",
@@ -29,11 +30,11 @@
     "cta": "Pedir una tarjeta"
   },
   "hero": {
-    "eyebrow": "Cuidado facial personalizado",
+    "eyebrow": "Cuidado facial en Mérida, Yucatán",
     "titleA": "Tu piel cambia.",
     "titleB": "Tu cuidado",
     "titleAccent": "también.",
-    "subtitle": "En Shalva escuchamos primero a tu piel y después diseñamos un ritual a su medida. Tratamientos conscientes, en un espacio pensado para que bajes el ritmo.",
+    "subtitle": "En Shalva escuchamos primero a tu piel y después diseñamos un ritual a su medida. Tratamientos faciales conscientes en Mérida, en un espacio pensado para que bajes el ritmo.",
     "badge": "Shalva · שלווה · serenidad"
   },
   "intent": {
@@ -57,7 +58,7 @@
   },
   "services": {
     "eyebrow": "El menú",
-    "subtitle": "Cada sesión se ajusta al estado de tu piel ese día. Sin paquetes complicados.",
+    "subtitle": "Faciales y tratamientos de piel en nuestro estudio de Mérida. Cada sesión se ajusta al estado de tu piel ese día, sin paquetes complicados.",
     "book": "Reservar",
     "duration": "Duración",
     "note": "La recomendación final siempre se confirma con la valoración profesional en cabina.",
@@ -97,20 +98,32 @@
   "process": {
     "title": "Un cuidado que te acompaña",
     "steps": [
-      { "title": "Escuchamos", "text": "Conversamos sobre tu piel, tu rutina y lo que quieres sentir." },
-      { "title": "Personalizamos", "text": "Elegimos técnicas y productos según lo que tu piel necesita hoy." },
-      { "title": "Tratamos", "text": "Un ritual consciente, sin prisas, en un espacio tranquilo." },
-      { "title": "Acompañamos", "text": "Seguimiento y recomendaciones para casa entre cada visita." }
+      {
+        "title": "Escuchamos",
+        "text": "Conversamos sobre tu piel, tu rutina y lo que quieres sentir."
+      },
+      {
+        "title": "Personalizamos",
+        "text": "Elegimos técnicas y productos según lo que tu piel necesita hoy."
+      },
+      {
+        "title": "Tratamos",
+        "text": "Un ritual consciente, sin prisas, en un espacio tranquilo."
+      },
+      {
+        "title": "Acompañamos",
+        "text": "Seguimiento y recomendaciones para casa entre cada visita."
+      }
     ]
   },
   "about": {
     "eyebrow": "Nuestra filosofía",
     "title": "Shalva significa serenidad",
     "paragraphs": [
-      "Creemos que una piel sana empieza con calma. Por eso cada cita en Shalva es tanto un tratamiento como una pausa: un momento para respirar, desconectar y reconectar contigo.",
-      "Trabajamos con técnicas respetuosas y productos seleccionados, sin promesas exageradas. Queremos que salgas con la piel luminosa y con la certeza de saber cómo cuidarla."
+      "Creemos que una piel sana empieza con calma. Por eso cada cita en Shalva es tanto un tratamiento como una pausa: un momento para respirar, desconectar y reconectar contigo, lejos del calor y el ritmo de la ciudad.",
+      "Trabajamos con técnicas respetuosas y productos seleccionados para el clima de Yucatán, sin promesas exageradas. Queremos que salgas con la piel luminosa y con la certeza de saber cómo cuidarla."
     ],
-    "signature": "— El equipo de Shalva",
+    "signature": "El equipo de Shalva",
     "values": [
       "Escuchar antes de recomendar",
       "Productos y técnicas adaptados a ti",
@@ -119,14 +132,14 @@
   },
   "gift": {
     "title": "Regala un momento de calma",
-    "text": "Las tarjetas de regalo de Shalva son el detalle perfecto para alguien que merece una pausa.",
+    "text": "Las tarjetas de regalo de Shalva son el detalle perfecto en Mérida para alguien que merece una pausa.",
     "cta": "Pedir por WhatsApp"
   },
   "visit": {
     "title": "Tu primera conversación",
     "subtitle": "Escríbenos con tus dudas o agenda directamente. Te respondemos con gusto.",
     "addressLabel": "Estudio",
-    "address": "Dirección por confirmar",
+    "address": "Mérida, Yucatán, México. Dirección exacta por confirmar.",
     "hoursLabel": "Horario",
     "days": {
       "tueFri": "Martes a viernes",
@@ -158,6 +171,7 @@
     "tagline": "Piel serena, tú en calma.",
     "explore": "Explorar",
     "follow": "Síguenos",
-    "rights": "Todos los derechos reservados."
+    "rights": "Todos los derechos reservados.",
+    "location": "Mérida, Yucatán, México"
   }
 }

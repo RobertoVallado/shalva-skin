@@ -1,11 +1,20 @@
-import React from "react";
-import { createRoot } from "react-dom/client";
+import { StrictMode } from "react";
+import { createRoot, hydrateRoot } from "react-dom/client";
 import "./styles/index.css";
-import "./i18n";
+import i18n from "./i18n";
 import App from "./App";
 
-createRoot(document.getElementById("root")!).render(
-  <React.StrictMode>
+const root = document.getElementById("root")!;
+const app = (
+  <StrictMode>
     <App />
-  </React.StrictMode>
+  </StrictMode>
 );
+
+// Production pages are prerendered (hydrate); the dev server serves an empty shell (render).
+if (root.firstElementChild) {
+  hydrateRoot(root, app);
+} else {
+  document.title = i18n.t("meta.title");
+  createRoot(root).render(app);
+}

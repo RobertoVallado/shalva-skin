@@ -19,7 +19,7 @@ export default function Visit() {
         <>
           {HOURS.map((h) => (
             <span key={h.days} className="block">
-              {t(`visit.days.${h.days}`)} · {"time" in h ? h.time : t("visit.closed")}
+              {t(`visit.days.${h.days}`)} · {"opens" in h ? `${h.opens} - ${h.closes}` : t("visit.closed")}
             </span>
           ))}
           <em className="block">{t("visit.byAppointment")}</em>

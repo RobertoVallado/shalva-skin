@@ -37,7 +37,7 @@
 .main-nav > a:not(.btn):hover::after { width: 100%; }
 
 .lang-switch { display: inline-flex; border: 1px solid var(--line); border-radius: var(--radius-pill); padding: 3px; }
-.lang-switch button {
+.lang-switch a {
   border: 0;
   background: transparent;
   font: inherit;
@@ -48,7 +48,7 @@
   cursor: pointer;
   color: var(--text-muted);
 }
-.lang-switch button[aria-pressed="true"] { background: var(--sand); color: var(--cocoa); font-weight: 600; }
+.lang-switch a[aria-current="page"] { background: var(--sand); color: var(--cocoa); font-weight: 600; }
 
 .hamburger { display: none; background: none; border: 0; padding: 8px; cursor: pointer; }
 .hamburger span { display: block; width: 24px; height: 1.5px; background: var(--cocoa); margin: 5px 0; transition: transform 0.3s, opacity 0.3s; }

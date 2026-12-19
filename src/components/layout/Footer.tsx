@@ -15,6 +15,7 @@ export default function Footer() {
         <div>
           <Logo variant="light" />
           <p className="footer-tagline">{t("footer.tagline")}</p>
+          <p>{t("footer.location")}</p>
         </div>
         <nav>
           <h4 className="label">{t("footer.explore")}</h4>
@@ -27,7 +28,7 @@ export default function Footer() {
           <Anchor href={SITE.links.email}>{SITE.email}</Anchor>
         </div>
       </div>
-      <div className="container footer-bottom">
+      <div className="container footer-bottom" suppressHydrationWarning>
         © {new Date().getFullYear()} {SITE.name}. {t("footer.rights")}
       </div>
     </footer>

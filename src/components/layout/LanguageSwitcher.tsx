@@ -1,23 +1,24 @@
 import { useTranslation } from "react-i18next";
-import { DEFAULT_LANGUAGE, LANGUAGES } from "../../i18n";
+import { DEFAULT_LANGUAGE, LANGUAGE_META, LANGUAGES } from "../../i18n";
 
+/** Links between the per-language URLs (crawlable, unlike a JS toggle). */
 export default function LanguageSwitcher() {
   const { i18n, t } = useTranslation();
   const current = i18n.resolvedLanguage ?? DEFAULT_LANGUAGE;
 
   return (
-    <div className="lang-switch" role="group" aria-label={t("header.language")}>
+    <nav className="lang-switch" aria-label={t("header.language")}>
       {LANGUAGES.map((lng) => (
-        <button
+        <a
           key={lng}
-          type="button"
+          href={LANGUAGE_META[lng].path}
+          hrefLang={LANGUAGE_META[lng].htmlLang}
           lang={lng}
-          aria-pressed={current === lng}
-          onClick={() => i18n.changeLanguage(lng)}
+          aria-current={current === lng ? "page" : undefined}
         >
           {lng.toUpperCase()}
-        </button>
+        </a>
       ))}
-    </div>
+    </nav>
   );
 }

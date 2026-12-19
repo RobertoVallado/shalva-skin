@@ -1,6 +1,7 @@
-// Opening hours. Entries without `time` render as closed.
+// Opening hours: drives the Visit section and the schema.org openingHours.
+// Entries without opens/closes render as closed.
 export const HOURS = [
-  { days: "tueFri", time: "10:00 – 19:00" },
-  { days: "sat", time: "9:00 – 15:00" },
-  { days: "sunMon" },
-] as const satisfies readonly { days: string; time?: string }[];
+  { days: "tueFri", dayOfWeek: ["Tuesday", "Wednesday", "Thursday", "Friday"], opens: "10:00", closes: "19:00" },
+  { days: "sat", dayOfWeek: ["Saturday"], opens: "09:00", closes: "15:00" },
+  { days: "sunMon", dayOfWeek: ["Sunday", "Monday"] },
+] as const satisfies readonly { days: string; dayOfWeek: readonly string[]; opens?: string; closes?: string }[];

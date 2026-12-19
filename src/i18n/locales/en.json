@@ -1,7 +1,8 @@
 {
   "meta": {
-    "title": "Shalva Skin Studio — Personalized skin care",
-    "description": "Personalized facials, skin treatments and wellness rituals at Shalva Skin Studio."
+    "title": "Shalva Skin Studio",
+    "description": "Skin care studio in Mérida, Yucatán. Personalized facials, peels, acne treatment, brows and lashes. Book your skin consultation.",
+    "ogDescription": "Personalized facials and skin care rituals in Mérida, Yucatán."
   },
   "common": {
     "book": "Book now",
@@ -29,11 +30,11 @@
     "cta": "Request a gift card"
   },
   "hero": {
-    "eyebrow": "Personalized skin care",
+    "eyebrow": "Skin care in Mérida, Yucatán",
     "titleA": "Your skin changes.",
     "titleB": "Your care",
     "titleAccent": "should too.",
-    "subtitle": "At Shalva we listen to your skin first, then design a ritual just for it. Mindful treatments in a space made for slowing down.",
+    "subtitle": "At Shalva we listen to your skin first, then design a ritual just for it. Mindful facials in Mérida, in a space made for slowing down.",
     "badge": "Shalva · שלווה · serenity"
   },
   "intent": {
@@ -57,7 +58,7 @@
   },
   "services": {
     "eyebrow": "The menu",
-    "subtitle": "Every session is tailored to how your skin is that day. No packages to decode.",
+    "subtitle": "Facials and skin treatments at our studio in Mérida. Every session is tailored to how your skin is that day, with no packages to decode.",
     "book": "Book",
     "duration": "Duration",
     "note": "Final recommendations are always confirmed during your in-studio professional assessment.",
@@ -97,20 +98,32 @@
   "process": {
     "title": "Care that stays with you",
     "steps": [
-      { "title": "We listen", "text": "We talk about your skin, your routine and how you want to feel." },
-      { "title": "We personalize", "text": "We choose techniques and products for what your skin needs today." },
-      { "title": "We treat", "text": "A mindful, unhurried ritual in a calm space." },
-      { "title": "We follow up", "text": "Home-care guidance and check-ins between every visit." }
+      {
+        "title": "We listen",
+        "text": "We talk about your skin, your routine and how you want to feel."
+      },
+      {
+        "title": "We personalize",
+        "text": "We choose techniques and products for what your skin needs today."
+      },
+      {
+        "title": "We treat",
+        "text": "A mindful, unhurried ritual in a calm space."
+      },
+      {
+        "title": "We follow up",
+        "text": "Home-care guidance and check-ins between every visit."
+      }
     ]
   },
   "about": {
     "eyebrow": "Our philosophy",
     "title": "Shalva means serenity",
     "paragraphs": [
-      "We believe healthy skin starts with calm. That's why every appointment at Shalva is as much a pause as it is a treatment: a moment to breathe, unplug and reconnect with yourself.",
-      "We use gentle techniques and carefully chosen products, with no exaggerated promises. We want you to leave with glowing skin and the confidence to care for it."
+      "We believe healthy skin starts with calm. That's why every appointment at Shalva is as much a pause as it is a treatment: a moment to breathe, unplug and reconnect with yourself, away from the heat and pace of the city.",
+      "We use gentle techniques and products chosen for the Yucatán climate, with no exaggerated promises. We want you to leave with glowing skin and the confidence to care for it."
     ],
-    "signature": "— The Shalva team",
+    "signature": "The Shalva team",
     "values": [
       "Listening before recommending",
       "Products and techniques adapted to you",
@@ -119,19 +132,19 @@
   },
   "gift": {
     "title": "Give a moment of calm",
-    "text": "Shalva gift cards are the perfect gesture for someone who deserves a pause.",
+    "text": "Shalva gift cards are the perfect gesture in Mérida for someone who deserves a pause.",
     "cta": "Request on WhatsApp"
   },
   "visit": {
     "title": "Your first conversation",
     "subtitle": "Send us your questions or book directly. We're happy to help.",
     "addressLabel": "Studio",
-    "address": "Address to be confirmed",
+    "address": "Mérida, Yucatán, Mexico. Exact address to be confirmed.",
     "hoursLabel": "Hours",
     "days": {
-      "tueFri": "Tuesday – Friday",
+      "tueFri": "Tuesday to Friday",
       "sat": "Saturday",
-      "sunMon": "Sunday & Monday"
+      "sunMon": "Sunday and Monday"
     },
     "closed": "closed",
     "byAppointment": "By appointment only.",
@@ -158,6 +171,7 @@
     "tagline": "Serene skin, a calmer you.",
     "explore": "Explore",
     "follow": "Follow us",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "location": "Mérida, Yucatán, Mexico"
   }
 }
