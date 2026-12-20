@@ -7,11 +7,36 @@
   },
   "email": "contacto@shalvaskinstudio.com",
   "instagram": "",
-  "formspreeId": "",
-  "areasServed": ["Mérida"],
+  "formsubmitAlias": "",
+  "areasServed": [
+    "Mérida"
+  ],
   "hours": [
-    { "days": "monWedFri", "dayOfWeek": ["Monday", "Wednesday", "Friday"], "opens": "16:00", "closes": "19:00" },
-    { "days": "sat", "dayOfWeek": ["Saturday"], "opens": "09:00", "closes": "19:00" },
-    { "days": "sun", "dayOfWeek": ["Sunday"], "opens": "15:00", "closes": "19:00" }
+    {
+      "days": "monWedFri",
+      "dayOfWeek": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "opens": "16:00",
+      "closes": "19:00"
+    },
+    {
+      "days": "sat",
+      "dayOfWeek": [
+        "Saturday"
+      ],
+      "opens": "09:00",
+      "closes": "19:00"
+    },
+    {
+      "days": "sun",
+      "dayOfWeek": [
+        "Sunday"
+      ],
+      "opens": "15:00",
+      "closes": "19:00"
+    }
   ]
 }

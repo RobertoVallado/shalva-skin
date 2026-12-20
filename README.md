@@ -9,7 +9,7 @@ Built from the [personal-hub react landing page](https://github.com/RobertoValla
 - React 18 + Vite + TypeScript
 - react-i18next: Spanish (default, at `/`) and English (at `/en/`)
 - Static prerendering at build time, so each language ships as full HTML with its own SEO tags
-- Formspree contact form
+- Contact form via [FormSubmit](https://formsubmit.co) (no account needed)
 - GitHub Pages, with a custom domain set in `public/CNAME`
 
 ## Development
@@ -55,7 +55,7 @@ All business values live in `src/config/settings.json`. Edit that file and rebui
 | `phone.display` | How the number is shown on the page (`999 134 1180`) |
 | `email` | Contact email. Leave `""` to hide it everywhere |
 | `instagram` | Instagram handle without `@`. Leave `""` to hide it everywhere |
-| `formspreeId` | Formspree form id (the part after `/f/`). Until set, the form shows an error on submit |
+| `formsubmitAlias` | Optional. FormSubmit delivers form messages to `email`. After the first message, FormSubmit emails an activation link and then a random alias: put the alias here so the address no longer appears in the page code. If both are empty, the form shows the "try WhatsApp" error |
 | `areasServed` | Cities served, used in the structured data. The first one is the locality |
 | `hours` | Opening hours: `days` is a key in `contact.days` in the locales, `opens`/`closes` are 24h times |
 | `siteUrl`, `businessName` | Canonical URL and business name |

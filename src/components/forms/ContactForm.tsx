@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from "react";
-import { useForm } from "@formspree/react";
 import { useTranslation } from "react-i18next";
 import { SITE } from "../../config/site";
 import Field from "./Field";
@@ -7,22 +6,21 @@ import "./ContactForm.css";
 
 type FieldName = "name" | "email" | "message";
 type Errors = Partial<Record<FieldName, string>>;
+type Status = "idle" | "sending" | "sent" | "failed";
 
 const EMAIL_RE = /^\S+@\S+\.\S+$/;
 
 export default function ContactForm() {
   const { t } = useTranslation();
-  // Until settings.json has a Formspree id, submissions fail gracefully and show the
-  // "try WhatsApp" error instead of crashing (useForm requires a non-empty key).
-  const [state, handleSubmit] = useForm(SITE.formspreeId || "not-configured");
+  const [status, setStatus] = useState<Status>("idle");
   const [errors, setErrors] = useState<Errors>({});
   const successRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (state.succeeded) successRef.current?.focus();
-  }, [state.succeeded]);
+    if (status === "sent") successRef.current?.focus();
+  }, [status]);
 
-  if (state.succeeded) {
+  if (status === "sent") {
     return (
       <div ref={successRef} tabIndex={-1} className="card contact-card success" role="status">
         <p className="success-mark">✦</p>
@@ -45,12 +43,36 @@ export default function ContactForm() {
 
   const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    const found = validate(e.currentTarget);
+    const form = e.currentTarget;
+    const found = validate(form);
     setErrors(found);
-    if (Object.keys(found).length === 0) await handleSubmit(e);
+    if (Object.keys(found).length > 0) return;
+
+    const data = Object.fromEntries(new FormData(form));
+    if (data._honey) return setStatus("sent"); // bot filled the hidden field: drop it quietly
+    if (!SITE.formEndpoint) return setStatus("failed");
+
+    setStatus("sending");
+    try {
+      const res = await fetch(SITE.formEndpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          ...data,
+          _subject: `Nuevo mensaje desde ${SITE.url.replace(/^https?:\/\//, "")}`,
+          _template: "table",
+          _captcha: "false",
+        }),
+      });
+      const body = await res.json().catch(() => ({}));
+      // FormSubmit answers success as the string "true"; before activation it answers "false".
+      setStatus(res.ok && String(body.success) === "true" ? "sent" : "failed");
+    } catch {
+      setStatus("failed");
+    }
   };
 
-  const serverError = state.errors !== null && !state.submitting;
+  const sending = status === "sending";
 
   return (
     <form className="card contact-card" onSubmit={onSubmit} noValidate>
@@ -60,14 +82,14 @@ export default function ContactForm() {
       <Field name="email" label={t("form.email")} type="email" autoComplete="email" error={errors.email} />
       <Field as="textarea" name="message" label={t("form.message")} rows={4} error={errors.message} />
 
-      <input type="text" name="_gotcha" className="honeypot" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+      <input type="text" name="_honey" className="honeypot" tabIndex={-1} autoComplete="off" aria-hidden="true" />
 
       <p className="error" role="alert">
-        {serverError ? t("form.error") : ""}
+        {status === "failed" ? t("form.error") : ""}
       </p>
 
-      <button type="submit" className="btn btn-primary btn-block" disabled={state.submitting}>
-        {state.submitting ? t("form.sending") : t("form.submit")}
+      <button type="submit" className="btn btn-primary btn-block" disabled={sending}>
+        {sending ? t("form.sending") : t("form.submit")}
       </button>
     </form>
   );
