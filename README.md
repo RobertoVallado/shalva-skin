@@ -2,7 +2,7 @@
 
 Website for **Shalva Skin Studio**, at-home facial and relaxation treatments in Mérida, Yucatán: https://shalvaskinstudio.com
 
-Built from the [personal-hub react landing page](https://github.com/RobertoVallado/personal-hub_react-landing-page) stencil.
+Built from the [Pensez Espagnol](https://github.com/RobertoVallado/pensez-espagnol) stencil.
 
 ## Stack
 
