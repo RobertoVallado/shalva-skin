@@ -48,25 +48,24 @@ export default function ContactForm() {
     setErrors(found);
     if (Object.keys(found).length > 0) return;
 
-    const data = Object.fromEntries(new FormData(form));
-    if (data._honey) return setStatus("sent"); // bot filled the hidden field: drop it quietly
-    if (!SITE.formEndpoint) return setStatus("failed");
+    const { botcheck, ...data } = Object.fromEntries(new FormData(form));
+    if (botcheck) return setStatus("sent"); // bot filled the hidden field: drop it quietly
+    if (!SITE.formKey) return setStatus("failed");
 
     setStatus("sending");
     try {
-      const res = await fetch(SITE.formEndpoint, {
+      const res = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
           ...data,
-          _subject: `Nuevo mensaje desde ${SITE.url.replace(/^https?:\/\//, "")}`,
-          _template: "table",
-          _captcha: "false",
+          access_key: SITE.formKey,
+          subject: `Nuevo mensaje desde ${SITE.url.replace(/^https?:\/\//, "")}`,
+          from_name: SITE.name,
         }),
       });
       const body = await res.json().catch(() => ({}));
-      // FormSubmit answers success as the string "true"; before activation it answers "false".
-      setStatus(res.ok && String(body.success) === "true" ? "sent" : "failed");
+      setStatus(res.ok && body.success === true ? "sent" : "failed");
     } catch {
       setStatus("failed");
     }
@@ -82,7 +81,7 @@ export default function ContactForm() {
       <Field name="email" label={t("form.email")} type="email" autoComplete="email" error={errors.email} />
       <Field as="textarea" name="message" label={t("form.message")} rows={4} error={errors.message} />
 
-      <input type="text" name="_honey" className="honeypot" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+      <input type="text" name="botcheck" className="honeypot" tabIndex={-1} autoComplete="off" aria-hidden="true" />
 
       <p className="error" role="alert">
         {status === "failed" ? t("form.error") : ""}
